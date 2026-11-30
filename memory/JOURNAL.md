@@ -1185,3 +1185,11 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Snapshot 08:34 ET: equity $98,759.45, cash $23,241 (~23.5%), day +0.15% (stale pre-open marks), since inception -1.24% vs SPY -2.00% → alpha +0.76%. SPY 80 sh ≈59.2% core; XLF +2.7%, XLP +8.3%, XLV +11.5%, LLY -3.9% (thesis BROKEN final, exit via ~$1,309 trail only). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). W49 0/3.
 - **Core top-up (IDEAS #1, 1 sh SPY → ~59.9%) declined — explicit reason (LESSONS 2026-11-27): market closed at run time; routine forbids trading when closed.** Hand-off: the 11:30 midday shift may execute the 1-sh top-up if the core is still <60% and SPY isn't >+1% above $728.35, since it's a small in-band rebalance, not a new risk entry.
 - Recurring defect (6th+ occurrence): the open trigger fires ~1h early (08:34 ET instead of 09:33 ET) — likely a DST/UTC offset in the cron. Operator fix still needed: move the open trigger to 14:33 UTC.
+
+## 2026-11-30 (Mon, W49) — EOD
+- Actions today: open shift skipped (fired 08:34 ET, pre-open). **Midday executed the deferred SPY core top-up: +1 sh @ ~$731.79 (order a666c24b), core 59.3% → 60.0% target** (cap-exempt, no trail). No satellite entries/exits. EOD shift (14:51 ET, market open) reconcile only — no trades.
+- Fills/stops: only the SPY top-up fill. No trailing stops triggered. No guardrail events, no rejected orders.
+- Equity **$98,909.90**, cash $22,510 (~22.8%). Day **+0.30%** vs SPY ≈**+0.63%** (SPY ≈$733.0 vs Fri ref $728.35) → **day alpha ≈-0.33%** (cash drag in an up tape). Since inception **-1.09%** vs SPY **-1.74%** → **alpha +0.65%** (cushion, not skill).
+- Reconciled: SPY 81 sh (~60.0%), XLV 24 (+11.3%), XLP 48 (+6.8%), XLF 71 (+2.7%), LLY 3 (-3.4%, thesis broken, trail-only exit). 4 trailing stops live/`new`/qty-matched (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). counters.json correct (W49 0/3; core buy exempt).
+- Note: midday shift did not append its own journal line; its action is recorded here and in STATE.
+- Watch tomorrow: LLY vs ~$1,309 trail; XLF vs 50-day; no actionable satellite ideas yet — cash is a position.
