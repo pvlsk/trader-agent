@@ -1179,3 +1179,9 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2026-11-27 (Fri) — W48 Friday review
 - No trades. Snapshot after the half-day close: equity $98,672.40, since inception -1.33% vs SPY -2.35% (alpha +1.02%). Week ≈+3.4% vs SPY ≈+4.9% → weekly alpha ≈-1.5% (cash drag in a rebound). 4 stops live. W48 0/3. **Grade B.** Full review in `memory/WEEKLY.md`; new LESSONS rule on deferred core rebalances.
+
+## 2026-11-30 (Mon, W49) — open shift (SKIPPED: fired before open)
+- Fired 08:34 ET (13:34 UTC); clock `is_open False`, next open 09:30 ET. Per routine: no trading.
+- Snapshot 08:34 ET: equity $98,759.45, cash $23,241 (~23.5%), day +0.15% (stale pre-open marks), since inception -1.24% vs SPY -2.00% → alpha +0.76%. SPY 80 sh ≈59.2% core; XLF +2.7%, XLP +8.3%, XLV +11.5%, LLY -3.9% (thesis BROKEN final, exit via ~$1,309 trail only). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). W49 0/3.
+- **Core top-up (IDEAS #1, 1 sh SPY → ~59.9%) declined — explicit reason (LESSONS 2026-11-27): market closed at run time; routine forbids trading when closed.** Hand-off: the 11:30 midday shift may execute the 1-sh top-up if the core is still <60% and SPY isn't >+1% above $728.35, since it's a small in-band rebalance, not a new risk entry.
+- Recurring defect (6th+ occurrence): the open trigger fires ~1h early (08:34 ET instead of 09:33 ET) — likely a DST/UTC offset in the cron. Operator fix still needed: move the open trigger to 14:33 UTC.
