@@ -1193,3 +1193,9 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Reconciled: SPY 81 sh (~60.0%), XLV 24 (+11.3%), XLP 48 (+6.8%), XLF 71 (+2.7%), LLY 3 (-3.4%, thesis broken, trail-only exit). 4 trailing stops live/`new`/qty-matched (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). counters.json correct (W49 0/3; core buy exempt).
 - Note: midday shift did not append its own journal line; its action is recorded here and in STATE.
 - Watch tomorrow: LLY vs ~$1,309 trail; XLF vs 50-day; no actionable satellite ideas yet — cash is a position.
+
+## 2026-12-01 (Tue, W49) — open shift (SKIPPED: fired before open)
+- Fired 08:33 ET (13:33 UTC); clock `is_open False`, next open 09:30 ET. Per routine: no trading.
+- Snapshot 08:33 ET (stale pre-open marks): equity $99,076.24, cash $22,510 (~22.7%), day +0.20%, since inception -0.92% vs SPY -1.35% → alpha +0.43% (cash cushion, not skill). SPY 81 sh ≈60.2% core (at target, inside band); XLV +10.7%, XLP +6.5%, XLF +2.6%, LLY -4.1% (thesis BROKEN final, exit via ~$1,309 trail only). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). W49 0/3. Loss cap ok.
+- Nothing would have traded even if open: IDEAS has 0 actionable satellites (SMH watch-only) and 0 core action (core ≈60.2%, already at target — no LESSONS 11-27 deferral issue).
+- Recurring defect (7th+ occurrence): the open trigger fires ~1h early (08:33 ET vs intended 09:33 ET) — the cron is at 13:33 UTC, which is 09:33 only under EDT. Operator fix still needed: move the open trigger to 14:33 UTC (or use CRON_TZ=America/New_York).
