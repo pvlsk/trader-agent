@@ -1214,3 +1214,9 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Reconciled vs `positions`: SPY 81 sh $59,880 (~60.3% core, at target, in band), XLV 24 (+9.9%), XLP 48 (+5.9%), XLF 71 (+2.5%), LLY 3 (-4.3%, thesis BROKEN final, trail-only exit ~$1,309). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). counters.json correct (W49 0/3).
 - Honest note: three straight up-days for SPY and our alpha has shrunk from +1.01% (11-27) to +0.16%. The ~23% cash is now a drag; with 3 open slots and 0 actionable ideas, premarket should look hard for a qualifying satellite rather than let cash sit by default.
 - Watch tomorrow: LLY vs ~$1,309 trail; XLP/XLF vs 50-days on a close; SMH rotation watch; whether alpha turns negative. Operator asks still open: triggers fire ~1h early (DST/UTC); cancel/replace subcommand in `scripts/alpaca.py`.
+
+## 2026-12-02 (Wed, W49) — open shift (SKIPPED: fired before open)
+- Fired 08:34 ET (13:34 UTC); clock `is_open False`, next open 09:30 ET. Per routine: no trading.
+- Snapshot 08:34 ET (stale pre-open marks): equity $99,540.41, cash $22,509.52 (~22.6%), day +0.32%, since inception -0.46% vs SPY -0.88% → alpha +0.42% (cash cushion, not skill). SPY 81 sh $60,030 ≈60.3% core (at target, inside band); XLV +10.7%, XLP +6.9%, XLF +3.0%, LLY -3.8% (thesis BROKEN final, exit via ~$1,309 trail only). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). W49 0/3. Loss cap ok.
+- Nothing would have traded even if open: IDEAS (12-02 pre-mkt) has 0 actionable satellites (SMH conditional on a close >$482) and 0 core action (core ≈60.3%, at target — no LESSONS 11-27 deferral issue).
+- Recurring defect (8th+ occurrence): the open trigger fires ~1h early (cron 13:33 UTC = 09:33 only under EDT). Operator fix still needed: move to 14:33 UTC or use CRON_TZ=America/New_York.
