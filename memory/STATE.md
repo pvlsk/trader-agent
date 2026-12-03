@@ -1,6 +1,6 @@
 # STATE — live portfolio (source of truth for what we hold and why)
 
-_Last updated: 2026-12-02 14:51 ET EOD (W49 Wed) — market OPEN (close 16:00; EOD trigger ~1h early again) — **no trades (reconcile only).** Equity **$99,578.92**, day **+0.36%** (SPY ≈+0.11% → day alpha ≈+0.25%), cash $22,509.52 (~22.6%), since inception **-0.42%** vs SPY **-0.78%** → alpha **+0.36%** (cash/defensive cushion, not skill). Book: SPY 81 sh ≈60.2% core (at target, in band); XLV 24 (+11.6%), XLP 48 (+7.5%), XLF 71 (+3.2%), LLY 3 (-2.5%, thesis BROKEN final, trail-only exit ~$1,309). 4 trailing stops live/`new`/qty-matched, same IDs. W49 0/3. Full detail: `memory/JOURNAL.md` 2026-12-02 EOD._
+_Last updated: 2026-12-03 08:34 ET open shift (W49 Thu) — **SKIPPED, market pre-open (trigger ~1h early again); no trades.** Equity **$98,800.30**, day **-0.67%** (pre-open marks; SPY quote $732.36 now agrees with positions feed), cash $22,509.52 (~22.8%), since inception **-1.20%** vs SPY **-1.81%** → alpha **+0.61%** (pre-open, noisy). Book unchanged: SPY 81 sh ≈60.0% core (at target); XLV 24 (+11.2%), XLP 48 (+6.8%), XLF 71 (+0.8%), LLY 3 (-2.5%, thesis BROKEN final, trail-only exit ~$1,309). 4 trailing stops live/`new`/qty-matched, same IDs. W49 0/3. Full detail: `memory/JOURNAL.md` 2026-12-03 open._
 
 ## Core
 | Symbol | Target % | Actual % | Notes |
