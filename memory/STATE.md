@@ -2,6 +2,8 @@
 
 _Midday shift 2026-12-04 11:26 ET (W49 Fri): market OPEN, no trades (hold & verify). Equity **$98,928.31**, day **-0.43%** (loss cap ok), since inception **-1.07%** vs SPY **-2.02%** → alpha **+0.95%**; cash $22,509.52 (~22.8%). Core SPY 81 sh ≈59.8% (at target, no midday action). All 4 satellite stops live/`new`/qty-matched, same IDs. LLY thesis BROKEN (final, trail-only ~$1,309); XLV +12.7% / XLP +8.8% extended winners (tighten blocked by cancel/replace gap); XLF +2.0% on-thesis. W49 0/3. Open shift 2026-12-04 08:33 ET: SKIPPED (market closed at fire time). Last full update: 2026-12-03 14:51 ET EOD shift (W49 Thu) — **journalist, market OPEN (close 16:00 ET; trigger ~1h early again); no trades (reconcile only).** Equity **$99,168.53**, day **-0.30%** (SPY ≈-0.36%; loss cap ok), cash $22,509.52 (~22.7%), since inception **-0.83%** vs SPY **-1.14%** → alpha **+0.31%** (cash/defensive cushion, not skill). Book unchanged: SPY 81 sh ≈60.2% core (at target); XLV 24 (+10.4%), XLP 48 (+7.2%), XLF 71 (+1.7%), LLY 3 (-4.3%, thesis BROKEN final, trail-only exit ~$1,309). 4 trailing stops live/`new`/qty-matched, same IDs. W49 0/3. Full detail: `memory/JOURNAL.md` 2026-12-03 EOD._
 
+_EOD shift 2026-12-04 14:50 ET (W49 Fri): no trades. Equity **$98,671.82**, day **-0.69%**, since inception **-1.33%** vs SPY **-2.28%** → alpha **+0.95%**; cash $22,509.52. Book unchanged (SPY 81 sh ≈59.8%; XLV +12.1%, XLP +8.2%, XLF +1.6%, LLY -2.2% broken/trail-only). 4 stops live/qty-matched, same IDs. SMH $445 << $482 trigger. W49 0/3._
+
 ## Core
 | Symbol | Target % | Actual % | Notes |
 |---|---|---|---|

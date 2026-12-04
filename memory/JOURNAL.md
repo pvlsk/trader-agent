@@ -1251,3 +1251,11 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Core SPY 81 sh $59,666 ≈**60.0%**, at target, so there's no core action owed (LESSONS 11-27: no skipped top-up). IDEAS had 0 actionable ideas. SMH was a conditional watch that couldn't trigger at an open anyway: it needed a daily close >$482.
 - `orders`: all 4 satellite trailing stops are live/`new`/qty-matched with the same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). Positions: XLV +12.5%, XLP +8.5%, XLF +3.0%, LLY -2.3% (thesis BROKEN final, trail-only exit ~$1,309).
 - Midday/EOD/Friday review: record SMH's official close vs $482 for Monday W50. Operator asks are still open: move the open trigger to 14:33 UTC / CRON_TZ=America/New_York, and add a cancel/replace subcommand.
+
+## 2026-12-04 (Fri, W49) — EOD recap (14:50 ET, fired ~1h before 16:00 close)
+- `clock`: market OPEN (close 16:00 ET). No trades today (hold & verify all day; open shift skipped, midday no-trade).
+- Snapshot (~14:50 ET): equity **$98,671.82**, day **-0.69%**, cash $22,509.52 (~22.8%), since inception **-1.33%** vs SPY **-2.28%** → alpha **+0.95%** (cash cushion, not skill). Loss cap -3% ok. W49 new positions 0/3.
+- Positions: SPY 81 sh $59,036 (-2.3%, ≈59.8% core, at target); XLV 24 +12.1%; XLP 48 +8.2%; XLF 71 +1.6%; LLY 3 -2.2% (thesis BROKEN final, trail-only exit ~$1,309).
+- `orders`: all 4 trailing stops live/`new`/qty-matched, same IDs (LLY 43903482, XLP 9f108b55, XLF 9d41c3f6, XLV f6e70576). No stop-outs, no guardrail events, no rejected orders.
+- SMH watch: last $445.04, far below the $482 trigger → no entry for Monday W50 unless it reclaims it.
+- Watch Monday: market-wide weakness (SPY -2.3% today); trigger timing fix and cancel/replace subcommand still open operator asks.
