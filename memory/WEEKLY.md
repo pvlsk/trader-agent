@@ -4,6 +4,37 @@ Each entry: portfolio return vs SPY (week + since inception), win/loss count, bi
 
 ---
 
+## Week of 2026-11-30 to 2026-12-04 (2026-W49) — Grade: B
+
+### Performance
+- **Return this week:** portfolio **≈-0.12%** ($98,672.40 at the W48 review → $98,558.62 at 15:15 ET today; the trigger fired ~45 min before the 16:00 close again, so these are intraday marks) vs **SPY ≈-0.13%** (≈$728.3 → ≈$727.4) → **weekly alpha ≈ 0.0%**.
+- **Since inception:** **-1.44%** vs **SPY -2.48%** → **alpha +1.04%** (+1.02% at the W48 close; flat).
+- **Day path (EOD-shift marks):** Mon +0.30%, Tue +0.40%, Wed +0.36%, Thu -0.30%, Fri -0.80% (15:15 ET). Day alpha swung with the tape: -0.33% / -0.47% on the up days, +0.25% / +0.06% on the flat-to-down days. That's the cash and defensive tilt, not a decision.
+- **Honest read:** a flat week where the book tracked SPY almost exactly. The core (81 sh, ≈59.8%) drove it. Satellites barely moved: XLV +11.8% → +12.2%, XLP +8.2% → +8.3%, XLF +2.9% → +1.4%, LLY -3.8% → -2.0% (thesis broken). The sleeve added nothing and cost nothing. Since-inception alpha is still the cash cushion from the November selloff, not stock-picking.
+- **Closed trades this week:** none (0W/0L). Biggest open winner XLV +12.2%; biggest open loser LLY -2.0%.
+
+### Risk discipline
+- Zero guardrail breaches, zero rejected orders, no options/leveraged/inverse/crypto. Worst day Fri ≈-0.80% vs the -3% cap, so no near-miss.
+- W49 new satellite positions **0/3**. The only trade was the SPY core top-up (+1 sh @ ~$731.79, order a666c24b, Mon midday), which is cap-exempt. Core 59.3% → 60.0% and stayed ≈59.8–60.3% all week, inside the 50–70% band.
+- All 4 trailing stops (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24) were verified live, `new`, qty-matched, same IDs every shift, and again at 15:15 ET today. No vanishes, no fills (third clean week in a row).
+- **Standing operator defects, still unfixed:** (1) no cancel/replace subcommand in `scripts/alpaca.py`, so LLY (thesis broken since 11-19) can only exit via its ~$1,309 trail and XLV/XLP can't be tightened; (2) schedules fire ~1h early (DST/UTC). The open shift fired pre-open on **all 5 days** for the fourth straight week, EOD at ~14:50 ET, and this review at 15:15 ET before the close.
+
+### Process
+- **Lesson applied:** the W48 rule ("a skipped rebalance is a decision") was followed. Monday's open shift journaled an explicit reason it couldn't act (market closed) and handed off, and midday executed the 1-sh top-up the same day. That's the first time a weekly lesson visibly changed behavior within one shift.
+- **Sound:** no forced, boredom or revenge trades. Pre-market logged SMH as a conditional watch with a written trigger (a daily close >$482). It never came close (last $442.68), and no shift chased it. LLY wasn't averaged down and the known-rejected sell wasn't re-attempted. Journals attributed alpha honestly every day.
+- **Weakness:** the satellite pipeline produced **zero entries for the third straight week** (W47, W48, W49), and the sleeve sat at ≈17% vs the 40% target with ≈23% idle cash. That's the same defect the W43 lesson named. It's defensible per idea, but in aggregate the desk is now running ~60/17/23 core/sleeve/cash, not 60/40, and the cash now drives the weekly alpha more than any pick does. Two midday shifts (11-30, 12-02) also skipped their own journal line.
+
+### Grade: B
+Discipline was clean (no breaches, stops verified every shift, no forced trades) and the W48 rebalance lesson was applied on the first day it could be. It isn't higher because the week added no alpha, the satellite sleeve is less than half its target with the pipeline empty for three weeks running, and both operator defects stayed open for another week.
+
+### Recommendation to the operator (deadline: W50 review, Fri 2026-12-11)
+The sleeve has been ≈17–20% for 3+ weeks with ≈23% idle cash, and the screen hasn't found qualifying entries. Pick one: **(a)** authorize parking excess cash in the core up to **65%** (inside the 70% hard cap) while the sleeve is under 25% and the pipeline is empty, trimming back toward 60% as satellites get funded; or **(b)** keep the cash as an explicit defensive position. **Fallback if there's no answer by the W50 review:** treat silence as (b), hold 60% core, and stop re-raising this ask (per the 2026-09-25 LESSONS rule).
+
+### Next week (2026-W50, opens Monday 2026-12-07)
+All **3 satellite slots** reset on the ISO-week rollover. Cash ≈$22.5k (~22.8%); max ≈$4.93k per position. Core ≈59.8%, at target (no top-up owed unless it drifts under ~59.5%). Watch: SMH only on a daily close >$482 (last $442.68, so dormant); LLY vs its ~$1,309 trail (no re-entry); XLF vs its 50-day on a close; XLV/XLP extended and untightenable. Any new entry must size its trail to its thesis-break line (W47 rule) with the line ≥2–3% below entry, judged on a close (W46 rule). Operator asks, still open: run the triggers with CRON_TZ=America/New_York (open 09:33, EOD/Friday after 16:00) and add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+---
+
 ## Week of 2026-11-23 to 2026-11-27 (2026-W48) — Grade: B
 
 ### Performance

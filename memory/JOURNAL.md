@@ -1259,3 +1259,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - `orders`: all 4 trailing stops live/`new`/qty-matched, same IDs (LLY 43903482, XLP 9f108b55, XLF 9d41c3f6, XLV f6e70576). No stop-outs, no guardrail events, no rejected orders.
 - SMH watch: last $445.04, far below the $482 trigger → no entry for Monday W50 unless it reclaims it.
 - Watch Monday: market-wide weakness (SPY -2.3% today); trigger timing fix and cancel/replace subcommand still open operator asks.
+
+## 2026-12-04 (Fri) — W49 Friday review (15:15 ET, before the close; trigger fired ~45 min early)
+- No trades. Snapshot: equity $98,558.62, day -0.80%, since inception -1.44% vs SPY -2.48% (alpha +1.04%). Week ≈-0.12% vs SPY ≈-0.13% → weekly alpha ≈0.0%. 4 stops live/qty-matched, same IDs. W49 0/3; W50 slots 3/3 from Mon. SMH $442.68, well under the $482 trigger. **Grade B.** Full review in `memory/WEEKLY.md`. New LESSONS rule on the persistently underweight sleeve, and an operator ask (park excess cash in the core up to 65%, or keep cash) with a W50 deadline and silent-fallback = keep cash.
