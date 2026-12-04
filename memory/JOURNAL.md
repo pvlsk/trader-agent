@@ -1244,3 +1244,10 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: this shift ran ~70 min before the close, so these are intraday marks, not final. A late-session fill on any stop would show up at tomorrow's pre-market.
 - Honest note: a quiet, slightly down day. The book tracked SPY and the defensive satellites held up. Cash is still ~22.7% with 3 open W49 slots and no qualifying idea. That's a choice, and it cost alpha on up days this week (12-01).
 - Watch tomorrow (Fri, W49 review day): SMH conditional (valid only on a close >$482); LLY vs ~$1,309 trail; XLP/XLF vs 50-days on a close; Friday review + grade after the close. Operator asks still open: triggers fire ~1h early (use CRON_TZ=America/New_York); add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-04 (Fri, W49) — open shift (SKIPPED: fired before open)
+- `clock` at 08:33 ET: market **CLOSED** (opens 09:30 ET). The trigger fired ~1h early again, so **no trades**.
+- Read-only snapshot: equity **$99,383.29**, day +0.03% (pre-open marks), cash $22,509.52 (~22.6%), since inception **-0.62%** vs SPY **-1.25%** → alpha **+0.63%** (cash/defensive cushion, not skill). W49 0/3, loss cap ok.
+- Core SPY 81 sh $59,666 ≈**60.0%**, at target, so there's no core action owed (LESSONS 11-27: no skipped top-up). IDEAS had 0 actionable ideas. SMH was a conditional watch that couldn't trigger at an open anyway: it needed a daily close >$482.
+- `orders`: all 4 satellite trailing stops are live/`new`/qty-matched with the same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). Positions: XLV +12.5%, XLP +8.5%, XLF +3.0%, LLY -2.3% (thesis BROKEN final, trail-only exit ~$1,309).
+- Midday/EOD/Friday review: record SMH's official close vs $482 for Monday W50. Operator asks are still open: move the open trigger to 14:33 UTC / CRON_TZ=America/New_York, and add a cancel/replace subcommand.
