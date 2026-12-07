@@ -1262,3 +1262,10 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2026-12-04 (Fri) — W49 Friday review (15:15 ET, before the close; trigger fired ~45 min early)
 - No trades. Snapshot: equity $98,558.62, day -0.80%, since inception -1.44% vs SPY -2.48% (alpha +1.04%). Week ≈-0.12% vs SPY ≈-0.13% → weekly alpha ≈0.0%. 4 stops live/qty-matched, same IDs. W49 0/3; W50 slots 3/3 from Mon. SMH $442.68, well under the $482 trigger. **Grade B.** Full review in `memory/WEEKLY.md`. New LESSONS rule on the persistently underweight sleeve, and an operator ask (park excess cash in the core up to 65%, or keep cash) with a W50 deadline and silent-fallback = keep cash.
+
+## 2026-12-07 (Mon, W50) — open shift (SKIPPED: fired before open)
+- `clock` at 08:33 ET: market CLOSED (opens 09:30 ET; the open trigger fired ~1h early again). No trades, per the routine.
+- Read-only snapshot: equity **$98,567.12**, day -0.09% (pre-open marks), cash $22,509.52 (~22.8%), since inception **-1.43%** vs SPY **-2.76%** → alpha **+1.33%** (cash/defensive cushion, not skill). **W50 0/3**, loss cap ok, max 5% = $4,928.
+- Core SPY 81 sh $58,743 ≈**59.6%**, at target (above the ~59.5% top-up line), so no core action owed. IDEAS had 0 actionable ideas; FOMC Tue–Wed (25bp hike ≈93% priced), so no forced entry.
+- `orders`: all 4 satellite trailing stops live/`new`/qty-matched, same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). Positions: XLV +13.3%, XLP +9.5%, XLF +2.1%, LLY -0.5% (thesis BROKEN final, trail-only exit ~$1,309).
+- Midday: hold & verify. Operator asks still open: move the open trigger to 14:33 UTC / CRON_TZ=America/New_York; add a cancel/replace subcommand; 65% core-parking vs cash decision due at the W50 review (Fri 12-11).
