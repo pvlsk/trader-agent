@@ -1269,3 +1269,13 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Core SPY 81 sh $58,743 ≈**59.6%**, at target (above the ~59.5% top-up line), so no core action owed. IDEAS had 0 actionable ideas; FOMC Tue–Wed (25bp hike ≈93% priced), so no forced entry.
 - `orders`: all 4 satellite trailing stops live/`new`/qty-matched, same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). Positions: XLV +13.3%, XLP +9.5%, XLF +2.1%, LLY -0.5% (thesis BROKEN final, trail-only exit ~$1,309).
 - Midday: hold & verify. Operator asks still open: move the open trigger to 14:33 UTC / CRON_TZ=America/New_York; add a cancel/replace subcommand; 65% core-parking vs cash decision due at the W50 review (Fri 12-11).
+
+## 2026-12-07 (Mon, W50) — EOD recap (14:50 ET, market OPEN; close 16:00 — trigger ~1h early again)
+- Actions today: **none.** Open shift skipped (fired pre-open), midday hold & verify, EOD reconcile only. No entries, exits, trims or top-ups.
+- Fills/stops: no fills, no trailing stops triggered. No guardrail events, no rejected orders. Loss cap -3% not near (day -0.75%).
+- Equity **$97,918.96**, cash $22,509.52 (~23.0%). Day **-0.75%** vs SPY ≈**-1.1%** (SPY $719.48 vs ~$727.4 Fri review mark; neither an official close) → **day alpha ≈+0.3%**. Since inception **-2.08%** vs SPY **-3.54%** → **alpha +1.46%** (up from +0.95% Fri EOD; cash/defensive cushion on a falling tape, not skill).
+- Reconciled vs `positions`: SPY 81 sh $58,280 (≈59.5% core, at target, in band), XLV 24 $4,438 (+12.2%), XLP 48 $4,437 (+8.3%), XLF 71 $3,995 (+1.3%), LLY 3 $4,261 (-2.0%; thesis BROKEN final, trail-only exit ~$1,309). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). STATE matches.
+- counters.json: `week_of` still reads 2026-W49 / 0, but `risk.py status` rolls it to W50 0/3 automatically — correct in effect; no hand edit.
+- Caveat: intraday marks ~70 min before the close, not final.
+- Honest note: SPY has slid ~3.5% since Fri's open; the book lost less because ~23% is cash and the satellites are defensive. That is cushion from under-investment, not stock-picking — the same allocation cost alpha on up days (12-01).
+- Watch tomorrow (Tue): core at the ~59.5% top-up line — top up 1 sh if the open snapshot is below it; FOMC starts (decision Wed 14:00 ET, 25bp ≈93% priced) → no forced entry; SMH $421.77 far below the $482 trigger; LLY vs ~$1,309 trail. Operator asks still open: trigger timing (CRON_TZ=America/New_York), cancel/replace subcommand, 65% core-parking decision due Fri 12-11.
