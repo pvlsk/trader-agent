@@ -1279,3 +1279,10 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: intraday marks ~70 min before the close, not final.
 - Honest note: SPY has slid ~3.5% since Fri's open; the book lost less because ~23% is cash and the satellites are defensive. That is cushion from under-investment, not stock-picking — the same allocation cost alpha on up days (12-01).
 - Watch tomorrow (Tue): core at the ~59.5% top-up line — top up 1 sh if the open snapshot is below it; FOMC starts (decision Wed 14:00 ET, 25bp ≈93% priced) → no forced entry; SMH $421.77 far below the $482 trigger; LLY vs ~$1,309 trail. Operator asks still open: trigger timing (CRON_TZ=America/New_York), cancel/replace subcommand, 65% core-parking decision due Fri 12-11.
+
+## 2026-12-08 (Tue, W50) — open shift (SKIPPED: fired before open)
+- `clock` at 08:33 ET: market CLOSED (opens 09:30 ET; the open trigger fired ~1h early again). No trades, per the routine.
+- Read-only snapshot: equity **$98,220.45**, day +0.14% (pre-open marks), cash $22,509.52 (~22.9%), since inception **-1.78%** vs SPY **-2.99%** → alpha **+1.21%** (cash/defensive cushion, not skill). **W50 0/3**, loss cap ok, max 5% = $4,911.
+- Core SPY 81 sh $58,559 ≈**59.6%**, above the ~59.5% top-up line, so no core action owed (and none possible pre-open). IDEAS had 0 actionable ideas (META/GLD watch-only for Thu post-FOMC); FOMC decision Wed 14:00 ET, so no forced entry.
+- `orders`: all 4 satellite trailing stops live/`new`/qty-matched, same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). Positions: XLV +12.2%, XLP +8.0%, XLF +1.5%, LLY -1.4% (thesis BROKEN final, trail-only exit ~$1,309).
+- Midday: re-check the core vs the 59.5% line on live marks (top up 1 sh only if below it and SPY ≤+1% above $721.10); otherwise hold & verify. Operator asks still open: move the open trigger to 09:33 America/New_York (it keeps firing at 08:33 ET); cancel/replace subcommand; 65% core-parking decision due Fri 12-11.
