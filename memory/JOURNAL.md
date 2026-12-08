@@ -1286,3 +1286,13 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Core SPY 81 sh $58,559 ≈**59.6%**, above the ~59.5% top-up line, so no core action owed (and none possible pre-open). IDEAS had 0 actionable ideas (META/GLD watch-only for Thu post-FOMC); FOMC decision Wed 14:00 ET, so no forced entry.
 - `orders`: all 4 satellite trailing stops live/`new`/qty-matched, same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). Positions: XLV +12.2%, XLP +8.0%, XLF +1.5%, LLY -1.4% (thesis BROKEN final, trail-only exit ~$1,309).
 - Midday: re-check the core vs the 59.5% line on live marks (top up 1 sh only if below it and SPY ≤+1% above $721.10); otherwise hold & verify. Operator asks still open: move the open trigger to 09:33 America/New_York (it keeps firing at 08:33 ET); cancel/replace subcommand; 65% core-parking decision due Fri 12-11.
+
+## 2026-12-08 (Tue, W50) — EOD recap (14:50 ET, market OPEN; close 16:00 — trigger ~1h early again)
+- Actions today: **none.** Pre-market research only (0 actionable ideas), open shift skipped (fired pre-open), midday hold & verify, EOD reconcile only. No entries, exits, trims or top-ups.
+- Fills/stops: no fills, no trailing stops triggered. No guardrail events, no rejected orders. Loss cap -3% nowhere near (day +0.25%).
+- Equity **$98,331.17**, cash $22,509.52 (~22.9%). Day **+0.25%** vs SPY ≈**+0.7%** (SPY ≈$724.33 vs $719.48 Mon EOD mark; neither an official close) → **day alpha ≈-0.4%**. Since inception **-1.67%** vs SPY **-2.88%** → **alpha +1.21%** (down from +1.46% Mon EOD).
+- Reconciled vs `positions`: SPY 81 sh $58,671 (≈59.7% core, at target, above the 59.5% top-up line → no top-up owed), XLV 24 $4,453 (+12.5%), XLP 48 $4,417 (+7.8%), XLF 71 $3,998 (+1.4%), LLY 3 $4,284 (-1.4%; thesis BROKEN final, trail-only exit ~$1,309). All 4 trailing stops live/`new`/qty-matched, same IDs (43903482 LLY, 9f108b55 XLP, 9d41c3f6 XLF, f6e70576 XLV). STATE matches.
+- counters.json: `week_of` still reads 2026-W49 / 0; `risk.py status` rolls it to W50 0/3 automatically — correct in effect, no hand edit.
+- Caveat: intraday marks ~70 min before the close, not final.
+- Honest note: on an up day the ~23% cash and defensive satellites lagged SPY by ~0.4% — the mirror image of Monday's cushion. Inception alpha remains under-investment, not skill.
+- Watch tomorrow (Wed): **FOMC decision 14:00 ET** (25bp ≈priced) → no new entries before the print; core vs 59.5% line; LLY vs ~$1,309 trail; SMH far below the $482 trigger. Operator asks still open: trigger timing (CRON_TZ=America/New_York), cancel/replace subcommand, 65% core-parking decision due Fri 12-11.
