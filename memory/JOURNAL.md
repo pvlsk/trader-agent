@@ -1296,3 +1296,10 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: intraday marks ~70 min before the close, not final.
 - Honest note: on an up day the ~23% cash and defensive satellites lagged SPY by ~0.4% — the mirror image of Monday's cushion. Inception alpha remains under-investment, not skill.
 - Watch tomorrow (Wed): **FOMC decision 14:00 ET** (25bp ≈priced) → no new entries before the print; core vs 59.5% line; LLY vs ~$1,309 trail; SMH far below the $482 trigger. Operator asks still open: trigger timing (CRON_TZ=America/New_York), cancel/replace subcommand, 65% core-parking decision due Fri 12-11.
+
+## 2026-12-09 (Wed, W50) — open shift (SKIPPED: fired before open)
+- Fired 08:33 ET; `clock` closed (next open 09:30 ET; trigger ~1h early again). No orders placed, per routine step 1.
+- Snapshot (pre-open marks): equity **$98,167.69**, day -0.15%, cash $22,509.52 (~22.9%). Since inception -1.83% vs SPY -3.13% → **alpha +1.30%**. Loss cap ok; W50 0/3.
+- Core SPY 81 sh $58,503 ≈**59.6%** (SPY last $722.54) — above the 59.5% top-up line, so **no top-up owed even had the market been open** (explicit decline reason per LESSONS 11-27). 
+- All 4 trailing stops live/`new`/qty-matched, same IDs (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24). No fills overnight.
+- IDEAS had 0 actionable satellites (no entry ahead of the 14:00 ET FOMC decision) — nothing lost by the skip. Midday: hold & verify; EOD: log the day P&L vs -3% cap and META ($640) / GLD ($347) / XLC levels for Thu.
