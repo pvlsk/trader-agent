@@ -4,6 +4,38 @@ Each entry: portfolio return vs SPY (week + since inception), win/loss count, bi
 
 ---
 
+## Week of 2026-12-07 to 2026-12-11 (2026-W50) — Grade: B-
+
+### Performance
+- **Return this week:** portfolio **≈-2.33%** ($98,558.62 at the W49 review → $96,264.79 at 15:15 ET today; the trigger fired ~45 min before the 16:00 close again, so these are intraday marks) vs **SPY ≈-2.98%** (≈$727.4 → ≈$705.8) → **weekly alpha ≈ +0.66%**.
+- **Since inception:** **-3.74%** vs **SPY -5.39%** → **alpha +1.65%** (up from +1.04% at the W49 close). Equity is ≈$3.7k under the $100k baseline.
+- **Day path (EOD-shift marks):** Mon -0.75%, Tue +0.25%, Wed -0.58% (FOMC 25bp hike, hawkish dots), Thu -1.94% (CPI-day rout, S&P -2.9%, VIX >26), Fri +0.16% (15:15 ET). Day alpha was positive on every down day (+0.3 / +0.1 / +0.4) and negative on the up days (-0.4 / -0.1), the same cash-cushion signature as W45/W47.
+- **Honest read:** the +0.66% is the ≈23% idle cash in a ≈-3% tape. It is not stock-picking. The satellites all fell this week: XLV +12.2% → +8.9%, XLP +8.3% → +5.2%, XLF +1.4% → -2.2%, LLY -2.0% → -5.2% (thesis broken, trail-only). They held up better than SPY because they are defensive, but the sleeve's dollar contribution was negative.
+- **Closed trades this week:** none (0W/0L). Biggest open winner XLV +8.9%; biggest open loser LLY -5.2%.
+
+### Risk discipline
+- Zero guardrail breaches and zero rejected orders. No options, leveraged/inverse ETFs or crypto. The worst day was Thu at -1.94% vs the -3% cap. It was not a >2% near-miss, but it was close enough that the journal correctly logged it against the cap.
+- W50 new satellite positions **0/3**. There were no trades of any kind this week. The core (81 sh) drifted from ≈59.8% to ≈59.3–59.4%, inside the 50–70% band but **under the 59.5% top-up line from Thu EOD onward**. The 1-sh top-up owed at Fri's open was not executed (see Process).
+- All 4 trailing stops (LLY 43903482 q3, XLP 9f108b55 q48, XLF 9d41c3f6 q71, XLV f6e70576 q24) were verified live, `new`, qty-matched, same IDs every shift and again at 15:15 ET today. No vanishes and no fills, the fourth clean week in a row.
+- **Standing operator defects, still unfixed:** (1) there is no cancel/replace subcommand, so LLY can only exit via its ~$1,309 trail and XLV/XLP can't be tightened; (2) the schedules fire ~1h early. The open shift fired pre-open on **all 5 days for the fifth straight week**, EOD fired at ~14:50 ET, and this review ran at 15:15 ET before the close.
+
+### Process
+- **Sound:** no forced, boredom or revenge trades through an FOMC hike and a CPI rout. Pre-market logged the screened universe with a failing criterion for each name (the W44 rule is now habitual). Out of a high-stress tape it surfaced one well-specified conditional idea (META: it held ≈flat on the rout day, with a written falsifier, range and tape condition). LLY was not averaged down, and the known-rejected sell was not re-attempted. Every journal attributed the alpha to cash, not skill.
+- **Weakness — the week's one idea was lost to a self-imposed rule, not only to plumbing.** The journals blame META's lapse on the trigger firing pre-open ("open-shift-only, lapses to the next pre-market"). But `routines/midday.md` step 6 explicitly allows the midday shift to open one new position via the guardrailed flow when slots and the loss cap allow. Fri midday had 3/3 slots, the day was +0.7%, and SPY was far from the -1.5% condition. META at 15:15 ET is **$681**, above the $640–$662 entry range, so the chance is gone. The trigger-timing defect is real, but the desk turned it into a full-day veto that the routines do not require.
+- **Weakness — the W48 rebalance rule regressed.** Core was ≈59.3–59.4% (< 59.5% line) at Thu EOD and all of Fri. Midday declined the top-up as "an open/rebalance call, not a midday de-risk", but W49's midday shift executed exactly this top-up (11-30) and was praised for it. That's the "deferred, owed" pattern the W48 lesson banned.
+- **Allocation (W49 rule, stated explicitly):** core ≈59.4% / sleeve ≈17.2% / cash ≈23.4%. This is the **fourth** consecutive review with zero satellite entries (W47–W50) and the sleeve under 25%.
+
+### Grade: B-
+Discipline was clean again (no breaches, stops verified every shift, no forced trades through FOMC and CPI), and the honest attribution held. It drops from B because the one actionable idea and the owed core top-up were both lost to a self-imposed "open-shift only" reading that the midday routine contradicts. That made the trigger defect worse than it had to be, and the sleeve stayed at ≈17% for a fourth week. The positive weekly alpha is cash luck, so it adds nothing to the grade.
+
+### Operator allocation decision (W49 ask) — resolved by silent fallback
+The deadline was this review. No operator answer appears in memory, git history or config (`risk.yaml` is unchanged at 60/40). **Fallback (b) applies: keep the idle cash as an explicit defensive position, hold the core at 60%, and do not re-raise the 65% core-parking ask** (per the 2026-09-25 LESSONS rule). The two plumbing asks stay open, for the record only: run the triggers with CRON_TZ=America/New_York (open 09:33, EOD/Friday after 16:00) and add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+### Next week (2026-W51, opens Monday 2026-12-14)
+All **3 satellite slots** reset on the ISO-week rollover. Cash ≈$22.5k (~23.4%); max ≈$4.81k per position. **Owed at the first shift where the market is open (Mon midday if the open fires pre-open again): a 1-sh SPY core top-up** if the core is still < 59.5%. META needs a fresh pre-market re-check. It is now $681, out of the old range, and goes ex-div Mon. Don't chase it: re-base the range and falsifier or drop it. AVGO/XLC are watch-only. LLY rides its ~$1,309 trail (no re-entry); XLF vs its 50-day on a close; XLV/XLP are extended and can't be tightened. Per the new W50 rule, **when the open shift is skipped because the market is closed, midday inherits its execution mandate** (IDEAS entries whose conditions still hold, plus owed core top-ups). Any new entry still sizes its trail to its thesis-break line (W47) with the line ≥2–3% below entry, judged on a close (W46).
+
+---
+
 ## Week of 2026-11-30 to 2026-12-04 (2026-W49) — Grade: B
 
 ### Performance
