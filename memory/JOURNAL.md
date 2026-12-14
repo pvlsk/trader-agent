@@ -1,5 +1,17 @@
 # JOURNAL — daily recaps (append-only, newest at top)
 
+## 2026-12-14 (Mon) — MIDDAY: TWO TRADES — SPY core top-up + META satellite entry (open shift's inherited mandate), day +0.20%, alpha +1.52%
+- **Context:** Risk-manager midday shift, market OPEN (close 16:00 ET; midday trigger fired ~1h early again). The open shift was SKIPPED (market closed at 08:33 fire time), so per **LESSONS 2026-12-11** midday inherits its execution list and must act on it, not defer.
+- **Trade 1 — SPY core top-up:** core was 59.46% ($57,347/82... 81 sh) < the 59.5% top-up line, inside band; SPY $707.78 ≈ Fri level (not a chase, tape +0.24%). `buy SPY --notional 708` → +1 sh @ ~$707.65, order `ae3091ab`, risk PASS (core exempt), no stop (buy-and-hold). Core 81→82 sh, **59.46% → 60.18%** (at target).
+- **Trade 2 — META satellite entry:** conditions from IDEAS/STATE held — META $677.40 ∈ $670–$692, SPY not down >1% vs Fri (up on the day). Dry-run first, then `buy META --pct 3 --trail-percent 7` → 4 sh @ ~$676.57 (~2.81%, $2,706), order `ebf35663`, 7% trailing stop `abf45875`, risk PASS. Thesis: RS leader, flat through the 12-10 rout, broke out of its $640–$662 base (Muse EU launch + MS OW/$720); **falsifier = a daily close < $645**; initial stop ≈$629.
+- **Guardrails:** Day P&L +0.20% vs -3% cap, no halt. W51 now **1/3**. 6 open positions, max 5% = $4,820. Both orders previewed with `--dry-run`, run as single invocations (no `||` fallback, LESSONS 07-08).
+- **Positions (no action):** LLY -5.1% thesis BROKEN (final) → trail-only ~$1,309 (cancel/replace gap). XLV +9.0% / XLP +5.0% extended winners — 7% tighten still blocked by the gap, left at 10%. XLF -2.5%, no confirmed close below its 50-day, left alone.
+- **Stops:** `orders` re-verified **5** trailing stops live/`new`/qty-matched after the buys (META 7% `abf45875` q4, LLY 10% `43903482` q3, XLP 10% `9f108b55` q48, XLF 10% `9d41c3f6` q71, XLV 10% `f6e70576` q24); no vanished stops.
+- **P&L:** Equity $96,401.97, day +0.20%. Since inception **-3.56%** vs SPY **-5.08%** → **alpha +1.52%** (cash/defensive cushion, not skill). Sleeve ≈20.0% ($19,286), cash ≈$19,096 (~19.8%).
+- **Watch next:** EOD (~14:50 ET) re-verify all 5 stops after the final fill, record META's official close vs the $645 falsifier, log day P&L vs the -3% cap. AVGO off the table this week (META-or-AVGO, META taken). Operator asks still open: trigger timing (midday → 17:25 UTC / CRON_TZ=America/New_York); cancel/replace subcommand.
+
+---
+
 ## 2026-09-29 (Tue) — EOD: book reconciled, no trades all session, day -0.28%, alpha -1.91%
 - **Actions:** No trades — desk-journalist EOD shift. `clock`: is_open true at 15:51 ET, close 16:00. `positions` and `orders` match `memory/STATE.md` share-for-share and order-for-order: SPY core 80 sh (~60.8%, in band) plus 10 satellites, all 10 trailing stops `new` and qty-matched (AMD `3827eac2` q7, XLK `66aa7dde` q19, XLB `a0547543` q76, JPM `63972ebe` q11, XLP `588fa70d` q48, IWM `23bc36dd` q13, V `36e05a68` q11, XLE `1b112315` q70, XLF `4c22f833` q71, XLV `1d53e9c2` q24). No fills, no stop-outs.
 - **No new entry:** cash $263.05 (flat since 09-18) is a hard lockout; W40 stays 0/3 slots used.
