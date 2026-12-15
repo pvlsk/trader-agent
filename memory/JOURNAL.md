@@ -1371,3 +1371,12 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: intraday marks ~70 min before the close, not final.
 - Honest note: the day's net is a META entry that is already -2.2% and an XLF exit at a small loss. The book still beats SPY only through cash drag on a down tape.
 - Watch Tue 12-15: META vs the $645 close falsifier (~2.5% away); LLY vs ~$1,309 trail; AVGO $353.86 (needs closes ≥$340 through Wed; META-or-AVGO rule now binds since META is held). Pre-market should look for a replacement for XLF's slot (W51 2 slots left). Operator asks still open: open trigger → 09:33 ET, cancel/replace subcommand.
+
+## 2026-12-15 (Tue) — Open shift (08:33 ET): SKIPPED, market closed at fire time
+- `clock`: is_open False at 08:33:51 ET; next open 09:30 ET. The open trigger fired ~1h early again (7th straight week). This is the trigger-timing defect, not a decision to pass. No orders submitted, no dry-runs.
+- Snapshot (pre-open marks): equity **$95,893.88**, day +0.51% (vs a likely-stale prior-equity mark), since inception **-4.11%** vs SPY **-6.17%** → alpha **+2.06%** (cash/defensive cushion, not skill). Cash $22,931.64 (~23.9%). Loss cap ok. W51 1/3, max 5% = $4,795.
+- Positions: SPY 82 sh $57,580 ≈**60.0%** (at target, no top-up owed), XLV 24 $4,314 (+9.0%), XLP 48 $4,277 (+4.4%), LLY 3 $4,109 (-5.5%; thesis BROKEN final, trail-only ~$1,309), META 4 $2,682 (-0.9%). Note: `quote` last trades unchanged from 07:05 (SPY $699.88, META $659.07) while position marks are firmer — pre-open marks are not reliable either way.
+- All 4 trailing stops live/`new`/qty-matched, same IDs (META abf45875 q4, LLY 43903482 q3, XLP 9f108b55 q48, XLV f6e70576 q24). No fills.
+- Cost of the skip today: none — IDEAS had 0 actionable satellites and no core rebalance was owed.
+- **Handoff to midday (LESSONS 12-11):** no inherited entry; verify-and-hold, META $645 close-falsifier check, LLY vs ~$1,309 trail. AVGO stays watch-only (needs ≥$340 closes through Wed AND META exited).
+- Operator asks still open: move the open trigger to 09:33 America/New_York (it fires 08:33 ET, likely a UTC/EST offset error), add the cancel/replace subcommand.
