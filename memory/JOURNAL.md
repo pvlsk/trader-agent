@@ -1380,3 +1380,14 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Cost of the skip today: none — IDEAS had 0 actionable satellites and no core rebalance was owed.
 - **Handoff to midday (LESSONS 12-11):** no inherited entry; verify-and-hold, META $645 close-falsifier check, LLY vs ~$1,309 trail. AVGO stays watch-only (needs ≥$340 closes through Wed AND META exited).
 - Operator asks still open: move the open trigger to 09:33 America/New_York (it fires 08:33 ET, likely a UTC/EST offset error), add the cancel/replace subcommand.
+
+## 2026-12-15 (Tue, W51) — EOD recap (14:50 ET, market OPEN; close 16:00 — trigger ~1h early again)
+- Actions today: **none.** Open shift skipped (market closed at its 08:33 fire time, 7th straight week); midday (11:25 ET) verify-and-hold with 0 actionable IDEAS and no core top-up owed (midday detail logged in STATE.md only, not journaled here at the time). EOD: reconcile only. No orders submitted, no rejected orders, no fills, no stops triggered.
+- No guardrail events. Loss cap not in play (day -0.44% vs -3%).
+- Equity **$94,981.14**, cash $22,931.64 (~24.1%). Day **-0.44%** (vs Alpaca prior-equity mark). EOD-to-EOD marks: $95,790.37 → $94,981.14 = **-0.84%** vs SPY $702.06 → $693.37 = **-1.24%** → **day alpha ≈+0.4%**. Since inception **-5.02%** vs SPY **-7.02%** → **alpha +2.00%** (up from +1.65% Mon EOD). That is cash and the defensive tilt on a falling tape, not stock-picking skill.
+- Reconciled vs `positions`: SPY 82 sh $56,866 (≈**59.9%** core, at target, above the 59.5% line → no top-up owed), XLV 24 $4,233 (+7.0%, $176.40), XLP 48 $4,238 (+3.5%, $88.28), LLY 3 $4,042 (-7.0%, $1,347.90; thesis BROKEN final, trail-only ~$1,309, ≈3% away), META 4 $2,670 (-1.3%, $667.25; 3.4% above the $645 close falsifier → thesis intact). **4 trailing stops live/`new`/qty-matched**, same IDs (META abf45875 q4 7%, LLY 43903482 q3, XLP 9f108b55 q48, XLV f6e70576 q24). STATE matches the broker; no changes needed beyond marks.
+- Sleeve ≈$15,183 ≈**16.0%** (target 40%); still well underweight.
+- counters.json: W51, `new_positions_this_week` 1 (META) — correct. No edit.
+- Caveat: intraday marks ~70 min before the close, not official closes.
+- Honest note: SPY is now -7.0% since inception and the book is -5.0%. Beating SPY by 2 points while both are losing money is a cushion, not a win. The extended defensive winners (XLV/XLP) gave back ~1 point each today and still sit on 10% trails I'd have tightened if the cancel/replace tool existed.
+- Watch Wed 12-16: retail sales, industrial production, flash PMIs. META vs the $645 close falsifier; LLY vs ~$1,309 trail; AVGO ($355.47) third straight ≥$340 close, but it is only actionable if META is exited first (META-or-AVGO rule). Operator asks still open: move the open/midday/EOD/Friday triggers off the ~1h-early firing; add a cancel/replace subcommand to `scripts/alpaca.py`.
