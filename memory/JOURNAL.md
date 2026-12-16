@@ -1391,3 +1391,12 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: intraday marks ~70 min before the close, not official closes.
 - Honest note: SPY is now -7.0% since inception and the book is -5.0%. Beating SPY by 2 points while both are losing money is a cushion, not a win. The extended defensive winners (XLV/XLP) gave back ~1 point each today and still sit on 10% trails I'd have tightened if the cancel/replace tool existed.
 - Watch Wed 12-16: retail sales, industrial production, flash PMIs. META vs the $645 close falsifier; LLY vs ~$1,309 trail; AVGO ($355.47) third straight ≥$340 close, but it is only actionable if META is exited first (META-or-AVGO rule). Operator asks still open: move the open/midday/EOD/Friday triggers off the ~1h-early firing; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-16 (Wed) — Open shift (08:33 ET): SKIPPED, market closed at fire time
+- `clock`: is_open False at 08:33:45 ET; next open 09:30 ET. The open trigger fired ~1h early again (8th straight week). This is the trigger-timing defect, not a decision to pass. No orders submitted, no dry-runs.
+- Snapshot (pre-open marks): equity **$94,778.11**, day +0.29% (vs a likely-stale prior-equity mark), since inception **-5.22%** vs SPY **-7.57%** → alpha **+2.35%** (cash/defensive cushion, not skill). Cash $22,931.64 (~24.2%). Loss cap ok. W51 1/3, max 5% = $4,739.
+- Positions: SPY 82 sh $56,787 ≈**59.9%** (at target, no top-up owed), XLV 24 $4,188 (+5.8%), XLP 48 $4,197 (+2.4%), LLY 3 $4,004 (-7.9%; thesis BROKEN final, trail-only ~$1,309), META 4 $2,676 (-1.1%; `quote` $657.98, ≈2.0% above the $645 close falsifier). `quote` last trades unchanged from 07:05 — pre-open marks are not reliable.
+- All 4 trailing stops live/`new`/qty-matched, same IDs (META abf45875 q4, LLY 43903482 q3, XLP 9f108b55 q48, XLV f6e70576 q24). No fills.
+- Cost of the skip today: none — IDEAS had 0 actionable satellites and no core rebalance was owed.
+- **Handoff to midday (LESSONS 12-11):** no inherited entry; verify-and-hold, META $645 close-falsifier check, LLY vs ~$1,309 trail; +1 sh SPY only if core <59.5% on a fresh snapshot. AVGO stays watch-only (META-or-AVGO rule).
+- Operator asks still open: move the open trigger to 09:33 America/New_York (it fires 08:33 ET), add the cancel/replace subcommand.
