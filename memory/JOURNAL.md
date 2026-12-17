@@ -1412,3 +1412,9 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: intraday marks ~70 min before the close, not official closes.
 - Honest note: realized satellite P&L this week is about -$485 (XLF -$108, LLY -$377), and both exits were slow-bleed theses that the trail, not judgment, closed. The book now runs about 60/12/28, so day-to-day alpha is mostly cash beta.
 - Watch Thu 12-17: pre-market re-screen to refill the sleeve (2 W51 slots left; log screened names and failing criteria). Also META vs the $645 close falsifier and AVGO ($362.48, three straight ≥$340 prints), which stays blocked by the META-or-AVGO rule. Fri 12-18 W51 review. Operator asks still open: move the triggers off the ~1h-early firing; add a cancel/replace subcommand.
+
+## 2026-12-17 (Thu, W51) — open shift 08:33 ET
+- **SKIPPED: market closed at fire time** (`clock` is_open False; next open 09:30 ET). Trigger ~1h early again. No trades, no dry-runs.
+- Snapshot (pre-open marks): equity $95,810.55, day +0.71%, since inception -4.19% vs SPY -6.66% → alpha +2.47%. Cash $26,900.89 (~28%). Core SPY 82 sh ≈60.2%, no top-up owed. Loss cap ok; W51 1/3.
+- `orders`: 3 trailing stops live/`new`/qty-matched, same IDs (META abf45875, XLP 9f108b55, XLV f6e70576).
+- Hand-off per LESSONS 12-11: midday must work the open list. That means AVGO #1 (3%, 7% trail) if AVGO trades $350–$372 and SPY is not down >1% vs $696.18. Otherwise it journals the failing condition.
