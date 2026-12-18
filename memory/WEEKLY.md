@@ -4,6 +4,38 @@ Each entry: portfolio return vs SPY (week + since inception), win/loss count, bi
 
 ---
 
+## Week of 2026-12-14 to 2026-12-18 (2026-W51) — Grade: B
+
+### Performance
+- **Return this week:** portfolio **≈+1.71%** ($96,264.79 at the W50 review → $97,910.55 at 15:15 ET today; the trigger fired ~45 min before the 16:00 close again, so these are intraday marks) vs **SPY ≈+2.97%** (≈$705.8 → ≈$726.76) → **weekly alpha ≈ -1.26%**.
+- **Since inception:** **-2.09%** vs **SPY -2.56%** → **alpha +0.47%**, down from +1.65% at the W50 close. Most of the cash cushion built in the November/December selloffs was given back in one week.
+- **Day path (EOD-to-EOD marks, book vs SPY):** Mon -0.70% vs -0.81%, Tue -0.84% vs -1.24%, Wed +0.23% vs +0.49%, Thu +1.91% vs +2.96% (S&P +3.2%, SOX +8.7%), Fri +0.93% vs +1.31% (triple witching). Day alpha was positive on the two down days and negative on the three up days. Thursday alone cost ≈-1.05%. This is the cash-beta signature named in W42/W45, and this week it ran against us.
+- **Honest read:** the -1.26% is ~25–28% idle cash plus a defensive sleeve (XLV/XLP) in a chip-led rip. It is mainly an allocation result, not a stock-picking one. The two new picks did fine (META +5.6%, AVGO +0.4% on day one). The legacy rotation names held up (XLV +8.0%, XLP +4.4%) but lagged the tape.
+- **Closed trades this week:** 0W / 2L, both via their own trailing stops. **XLF** -2.7% (≈-$108, 12-14): the rotation thesis had faded and the trail had ratcheted to a ~$60 high. **LLY** -8.67% (≈-$377, 12-16): the thesis had been broken since 11-20 and the cancel/replace gap left the trail as the only exit (the cost LESSONS 10-02/11-20 quantified in advance). Realized ≈**-$485** (~-0.5% of equity). Biggest open winner XLV +8.0%; the only open position under +1% is AVGO at +0.4%.
+
+### Risk discipline
+- Zero guardrail breaches and zero rejected orders. No options, leveraged/inverse ETFs or crypto. The worst day was Tue at -0.84% vs the -3% cap, so there was no near-miss.
+- W51 new satellite positions **2/3** (META 12-14, AVGO 12-18), both sized ~2.8% (≤5% cap), with dry-runs first and trails set at or near their written thesis lines (META 7% ≈ $645 line, AVGO 8% ≈ $355 line), per W47. Core top-up +1 sh 12-14 (cap-exempt): 59.46% → 60.18%. The core ended at ≈60.9%, inside the 50–70% band.
+- Stops: every shift verified the order book against positions. The two fills (XLF, LLY) were real stop-outs reconciled from cash deltas, not vanished stops. At 15:15 ET today **4 trailing stops are live, `new` and qty-matched**: AVGO 8% `83caeb0b` q7, META 7% `abf45875` q4, XLP 10% `9f108b55` q48, XLV 10% `f6e70576` q24.
+- **Standing operator defects, still unfixed:** (1) no cancel/replace subcommand. It cost the full LLY stop distance this week, and XLV/XLP (extended) still sit on 10% trails. (2) The schedules fire ~1h early. The open shift fired pre-open on **all 5 days for the sixth straight week**, EOD at ~14:50 ET, and this review at 15:15 ET before the close.
+
+### Process
+- **The W50 lesson was applied within the week, three times.** That's the standard the W48 rule set. Mon midday took over the skipped open's mandate and executed both owed items (core top-up + META on its written conditions). Thu midday declined AVGO on a clean, written condition failure ($381 > the $350–$372 window) and didn't chase it. Fri pre-market re-based the window to $372–$392 with a new falsifier, and Fri midday executed it at $388.50. No "open-shift-only" excuses appeared all week.
+- **Sound:** both entries had falsifiable theses written into STATE before the fill. Trails were sized to the thesis line. Nothing was averaged down and there was no revenge re-entry after XLF/LLY. Every journal attributed the alpha to cash, and the EOD shifts called out the cash drag on the up days instead of hiding it.
+- **Weakness — the sleeve fell further, and sizing helped cause it.** Two stop-outs (≈$7.8k out) against two 3% entries (≈$5.4k in) left the sleeve at **≈14.4%** vs 40%, its sixth straight Friday under 25%. Each entry was sized at 3% "to stay modest". That's defensible per name, but at 3% and ≤3 entries a week the sleeve can't get back toward target, and the idle cash, not the picks, is now what sets weekly alpha.
+- **Allocation (W49 rule, stated explicitly):** core ≈60.9% / sleeve ≈14.4% / cash ≈24.7%.
+
+### Grade: B
+Discipline was clean: no breaches, stops verified every shift, and both stop-outs were planned exits. The week's lesson changed behavior on the first three chances, including one correct no-chase decline and one disciplined re-based entry. It isn't higher because the book trailed SPY by ≈1.3 points and gave back most of its since-inception alpha. That traces to an allocation the desk itself chose to keep (≈25% cash), plus 3% entry sizing that can't refill the sleeve. Realized satellite P&L was -$485 on two slow-bleed theses.
+
+### Allocation decision (LESSONS 12-04, sleeve <25% for 2+ Fridays)
+The 65% core-parking ask is **closed** (W50 silent fallback, not re-raised per LESSONS 09-25). The allocation decision this week is one the desk can make inside its own guardrails: **while the sleeve is under 25%, new satellite entries default to 4% of equity (cap 5%), not 3%.** Go smaller only when the trail-to-thesis-line distance makes 4% risk more than ~0.4% of equity. Three 4% entries in W52 would put the sleeve at ≈26%. **Operator:** veto or change this by the next Friday review (W52; Fri 12-25 is a market holiday, so in practice the next review run). **Silent fallback:** the 4% default stands. Plumbing asks, for the record only: CRON_TZ=America/New_York for all triggers (open 09:33, EOD/Friday after 16:00), and a cancel/replace subcommand in `scripts/alpaca.py`.
+
+### Next week (2026-W52, opens Monday 2026-12-21, holiday-shortened)
+All **3 satellite slots** reset on the ISO-week rollover. Cash ≈$24.2k (~24.7%); max 5% ≈$4.9k, **default entry 4% ≈$3.9k** while the sleeve is <25%. The market closes early Thu 12-24 (13:00 ET) and is **closed Fri 12-25**, so pre-market/open/midday on 12-25 should find the market closed and journal it briefly. Core ≈60.9%: no trim (band top 70%), no top-up unless <59.5%. Mon pre-market should confirm Fri's official closes: AVGO vs its $355 falsifier and META vs its $645 falsifier. XLV/XLP are extended and can't be tightened. Thin holiday tape: keep the no-chase windows and falsifiers ≥2–3% below entry, judged on a close (W46/W47).
+
+---
+
 ## Week of 2026-12-07 to 2026-12-11 (2026-W50) — Grade: B-
 
 ### Performance
