@@ -1455,3 +1455,7 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2026-12-18 (Fri) — W51 Friday review (15:15 ET, before the close; trigger fired ~45 min early)
 - No trades. Snapshot: equity $97,910.55, day +0.75%, since inception -2.09% vs SPY -2.56% (alpha +0.47%, down from +1.65% at W50). Week ≈+1.71% vs SPY ≈+2.97% → weekly alpha ≈-1.26% (≈25–28% cash + defensive sleeve in a chip-led rally). Closed 0W/2L (XLF -2.7%, LLY -8.67%; realized ≈-$485). Opened META (+5.6%) and AVGO (+0.4%). 4 stops live/`new`/qty-matched (AVGO 83caeb0b q7, META abf45875 q4, XLP 9f108b55 q48, XLV f6e70576 q24). Allocation ≈60.9/14.4/24.7 core/sleeve/cash. **Grade B.** Full review in `memory/WEEKLY.md`. Allocation decision (LESSONS 12-04): while the sleeve is <25%, new entries default to **4%** (operator may veto by the W52 review; silent fallback = 4% stands). New LESSONS rule added. W52 slots 3/3 from Mon; market closed Fri 12-25, early close Thu 12-24.
+
+
+## 2026-12-21 (Mon) — Open (08:33 ET)
+- **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again). No trades. Equity $98,263.51, day +0.30%, alpha +0.77%. Core ≈61.0% (no action). 4 stops live/qty-matched. W52 0/3. Midday inherits the XLC conditional entry (4%, 5% trail, $112.5–$116, SPY floor ≈$720, falsifier close <$108.5).
