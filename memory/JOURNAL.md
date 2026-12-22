@@ -1481,3 +1481,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - counters.json: W52, `new_positions_this_week` 1 (XLC). That is correct, so no edit.
 - Caveat: intraday marks ~69 min before the close, not official closes. Midday asked EOD to record the official XLC/AVGO/META closes; that is not possible at this fire time, so it passes to Tue pre-market. I also did not check the House chip-curbs vote result.
 - Watch Tue 12-22: the House vote result and its effect on AVGO, plus Mon's official closes vs $108.5 / $355 / $645. 2 slots left in a thin holiday week (early close Thu 12-24 13:00 ET, closed Fri 12-25). Operator asks still open: move the triggers off the ~1h-early firing (CRON_TZ=America/New_York); add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-22 (Tue) — Open (08:33 ET)
+- **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $97,998.11, day -0.30%, alpha -0.13% (pre-open marks). Core ≈60.9% (no action). 5 stops live/qty-matched. W52 1/3. Midday inherits the V conditional entry (4%, 5% trail, $424–$438, SPY floor $724.6, falsifier close <$412) and an AVGO stop-out check.
