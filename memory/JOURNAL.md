@@ -1511,3 +1511,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - counters.json: W52, `new_positions_this_week` 2 (XLC, V). That is correct, so no edit.
 - Caveat: intraday marks ~69 min before the close, not official closes. The official V/XLC/AVGO/META closes midday asked for pass to Thu pre-market. I did not check the 08:30 PCE/GDP numbers or the chip-curbs bill's signature.
 - Watch Thu 12-24 (**early close 13:00 ET**): V's first close vs $417, AVGO on any bill signing, 1 slot left. The Thu EOD trigger fires ~14:50 ET, after that close: it was still a trading day, so it needs a full recap, not a "market closed" note. Closed Fri 12-25, when the W52 review trigger is due. Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-24 (Thu) — Open (08:33 ET)
+- **Skipped: market closed at fire time** (opens 09:30, early close 13:00; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $98,932.45, day +0.23%, alpha +0.46% (pre-open marks). Core ≈61.1% (no action). 6 stops live/qty-matched. W52 2/3. Nothing for midday to inherit: IDEAS has 0 actionable names, so the last W52 slot stays unused and AMZN is re-screened Mon 12-28.
