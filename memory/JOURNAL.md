@@ -1526,3 +1526,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - counters.json: W52, `new_positions_this_week` 2 (XLC, V). That is correct, so no edit.
 - Caveat: prices are last trades about 1h50 after the 13:00 close. They may include after-hours prints and were not checked against official closes, though every falsifier has at least 7% of room. I did not check news on the chip-curbs bill.
 - Watch: closed Fri 12-25; the W52 review trigger still fires and owes the grade and the XLP decision. **Mon 12-28 (W53, 3 fresh slots):** any chip-curbs bill decision over the closure (AVGO gap risk). AMZN $273.89 is above its $270 condition but lagged SPY over Wed + Thu (≈+0.4% vs ≈+1.6%), so it does not qualify as written. Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-25 (Fri) — Open (08:33 ET)
+- **Skipped: market closed all day (Christmas).** Next open Mon 12-28 09:30 ET. No trades. Equity $99,367.18, day 0.00%, alpha +0.14%. Core ≈61.1% (no action). 6 stops live/qty-matched. W52 2/3. Read the schedule list: the open trigger is `33 13 * * 1-5` UTC (08:33 ET in winter), so Monday's open shift will also fire before the bell unless the operator changes it; midday then inherits the conditional XLRE entry. Operator notified.
