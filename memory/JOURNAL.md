@@ -1536,3 +1536,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Core SPY 82 sh $60,699 ≈**61.1%** (inside band, no action). Sleeve ≈22.0%. No order-book re-check run (market shut, no fills possible since the 07:05 open-shift verification showed all 6 stops `new`/qty-matched: V `8f3a884a` q8 5%, XLC `30fd5662` q33 5%, AVGO `83caeb0b` q7 8%, META `abf45875` q4 7%, XLP `9f108b55` q48 10%, XLV `f6e70576` q24 10%).
 - Nothing to inherit: open shift journaled 0 actionable IDEAS today (XLRE is conditional **for Mon 12-28**, not today), no owed core action. AVGO gap risk (chip-bill signing over the closure) remains the one thing that could move while shut, but the stop cannot act until Monday.
 - **Next:** EOD trigger (~14:50 ET) will also find the clock closed on a holiday → holiday skip note. The W52 Friday-review trigger is due today on Thursday's marks; if it doesn't run, Mon 12-28 pre-market notes the gap. Mon 12-28 open shift will fire pre-bell → midday inherits the conditional XLRE entry (LESSONS 12-11).
+
+## 2026-12-25 (Fri) — EOD (14:50 ET)
+- **Market closed all day (Christmas).** No trades. Equity $99,367.18, day 0.00%, since inception -0.63% vs SPY -0.78% → alpha +0.14%. Positions match STATE; order book re-checked, 6 stops live/`new`/qty-matched, same IDs. W52 closes at 2/3 new positions. Next session Mon 12-28 09:30 ET.
