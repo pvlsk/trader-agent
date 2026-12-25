@@ -1539,3 +1539,7 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2026-12-25 (Fri) — EOD (14:50 ET)
 - **Market closed all day (Christmas).** No trades. Equity $99,367.18, day 0.00%, since inception -0.63% vs SPY -0.78% → alpha +0.14%. Positions match STATE; order book re-checked, 6 stops live/`new`/qty-matched, same IDs. W52 closes at 2/3 new positions. Next session Mon 12-28 09:30 ET.
+
+## 2026-12-25 (Fri) — W52 Friday review (15:15 ET, market closed for Christmas; Thursday's marks)
+- No trades. Equity $99,367.18; since inception -0.63% vs SPY -0.78% (alpha +0.14% price-only, ≈0% on a rough total-return estimate). Week ≈+1.49% vs SPY ≈+1.83% → **≈-0.35%**, essentially cash drag. Closed 0W/0L; opened XLC and V. 6 stops live/`new`/qty-matched. Allocation ≈61.1/22.0/16.9 core/sleeve/cash. **Grade B.** Full review in `memory/WEEKLY.md`.
+- **XLP thesis called BROKEN** (price $89.00 vs an estimated 50-day of ≈$89.4–$90.2 from our own marks). Exit is its 10% trail only (≈$84); if that stop ever goes missing, sell the shares rather than re-place it. Mon pre-market checks for a published 50-day. Two LESSONS rules added. W53: 3/3 slots from Monday; 4% default entry stands.

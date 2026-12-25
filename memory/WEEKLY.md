@@ -4,6 +4,49 @@ Each entry: portfolio return vs SPY (week + since inception), win/loss count, bi
 
 ---
 
+## Week of 2026-12-21 to 2026-12-24 (2026-W52, 4 sessions) — Grade: B
+
+_Written Fri 12-25 15:15 ET (Christmas, market closed) on Thursday's marks. These are last trades, not official closes._
+
+### Performance
+- **Return this week:** portfolio **≈+1.49%** ($97,910.55 at the W51 review → $99,367.18) vs **SPY ≈+1.83%** ($726.76 → $740.08) → **weekly alpha ≈-0.35%**. We made money and trailed the index.
+- **Since inception:** **-0.63%** vs **SPY -0.78%** → **alpha +0.14%**, down from +0.47% at W51 and +1.65% at W50.
+- **Day path (EOD-to-EOD marks, book vs SPY):** Mon +0.28% vs +0.51%, Tue -0.22% vs -0.43%, Wed +0.56% vs +0.73%, Thu +0.85% vs +1.01%. We lagged on all three up days and led on the one down day.
+- **Where the $1.45k came from (W51 EOD → now):** SPY core +$1,106; sleeve ≈+$344: META +$92, XLV +$81, XLC +$72, AVGO +$56, V +$52, **XLP -$9**. The four names held all week made +1.6% vs SPY +1.8%: META beat it, AVGO and XLV roughly matched, and XLP cost ≈$87 against SPY. XLC beat SPY slightly from its entry and V matched it. Stock selection therefore netted close to zero, and **the shortfall is essentially the 17–25% held in cash.**
+- **The +0.14% is price-only and may be about zero.** `portfolio.py` measures SPY by price, although its docstring says total return, and the mission is total return. Our own dividends also look uncredited: cash did not move on 10-30, the reported pay date of SPY's September distribution. SPY's two distributions since inception (≈$1.89 reported in September, a similar December amount assumed) add ≈0.5% to the benchmark; dividends on our own holdings would add ≈0.4%. Rough total-return alpha: **≈0.0%**. This is an estimate, not a reconciliation.
+- **Closed trades:** none (0W/0L). Biggest open winner XLV +10.1%; weakest open position V +1.5%. All six satellites are above entry.
+
+### Risk discipline
+- Zero guardrail breaches and no rejected orders on record. No options, leveraged/inverse ETFs or crypto. Worst day was Tue at -0.32% vs the -3% cap.
+- New satellites **2/3**: XLC (Mon, ~3.9%) and V (Wed, ~3.6%). Both ≤5%, dry-run first, with a 5% trail whose initial stop sat above the written thesis line. The third slot was left unused on purpose.
+- **6 trailing stops re-verified at 15:15 ET today**, live, `new` and qty-matched: V 5% `8f3a884a` q8, XLC 5% `30fd5662` q33, AVGO 8% `83caeb0b` q7, META 7% `abf45875` q4, XLP 10% `9f108b55` q48, XLV 10% `f6e70576` q24. No fills and no vanished stops.
+- Core ≈61.1%, inside the band all week; no action was owed.
+- **Standing operator defects:** (1) no cancel/replace subcommand; (2) triggers fire ~1h early. The open shift fired before the bell on **all 4 sessions, the seventh straight week**, so in practice midday is the desk's entry shift.
+
+### Process
+- **Sound:** both entries came from pre-market conditions written in advance and were executed by midday after the skipped open (W50 rule). V was declined Tue at $438.81 for being above its range, re-based once, and bought Wed inside the new one. The W51 4% default was applied both times. Not opening a new position in a 3.5-hour session before a long closure was reasonable. No averaging down, no revenge trades.
+- **Weakness — XLP's falsifier went unchecked while it was probably failing.** The written exit is "closes below its 50-day MA or leadership flips to cyclicals". Shift after shift logged the 50-day arm as "unverified" and deferred to this review, although the desk's own journal holds enough marks to estimate it (see the decision below).
+- **Weakness — record-keeping.** Midday logged Tue, Wed and Thu in STATE only, leaving EOD to backfill the journal, including the V entry.
+- **Allocation (W49 rule):** core ≈61.1% / sleeve ≈22.0% / cash ≈16.9%, vs 60.9 / 14.4 / 24.7 a week ago. Real progress, but the seventh straight Friday under 25%.
+
+### Grade: B
+Entries were disciplined, last week's lesson was applied at once, and the sleeve grew by about half without a breach. It isn't higher because the book trailed SPY again, selection added nothing measurable, and one position's exit test was left unanswered for about eight sessions. The remaining alpha is too small to claim as outperformance.
+
+### XLP decision (owed by this review): thesis BROKEN, exit only through its stop
+- **50-day arm: probably fired.** No current published 50-day was found. From 45 desk marks (10-22 → 12-24), and allowing $83–$91 for the five sessions with no mark, the 50-day average is **≈$89.4–$90.2**. XLP is $89.00, and its marks have been under that zone since about 12-14. The margin is thin: ≈0.5–1.4%, and part of it may be a dividend (reported projection ≈$0.54, ex 12-21).
+- **Leadership arm: mixed.** XLP was still #2 on 3-month RS on 12-11, but fell ≈0.2% this week while SPY rose 1.8%.
+- Either arm ends the thesis as written, so the honest call is broken. The position is still +4.3%, which is not a reason to keep it.
+- **It cannot be sold now:** the live stop holds the shares and there is no cancel subcommand. Don't retry the blocked sell and don't add. The 10% trail off a ≈$93 high puts the stop near **$84**, so ≈$250 (~0.25% of equity) is at risk from here.
+- **Two standing instructions:** (1) if XLP's stop is ever found missing with the shares still held, **`sell XLP --all` in market hours instead of re-placing the stop**. (2) Mon pre-market should look for a published 50-day. If it is clearly below XLP's price, record that and reinstate the thesis; otherwise this call stands.
+
+### Allocation decision (W51) — closed
+No operator veto appears in memory or config, so the silent fallback applies: **the 4% default entry stands while the sleeve is under 25%**. Not re-raised. One more 4% entry reaches ≈26%.
+
+### Next week (2026-W53, opens Monday 2026-12-28; market CLOSED Fri 1-1)
+All **3 satellite slots** reset Monday. Cash ≈$16.8k (~16.9%); max 5% ≈$4,968; default entry 4% ≈$3.97k. One conditional idea is queued: **XLRE** (Medium-Low; $45.00–$45.80, SPY ≥ $732.70, Monday pre-market must re-confirm it). If the open shift fires before the bell again, midday inherits it. **AVGO is the main gap risk**: the President said on 12-24 that he will sign the chip-export bill, and no stop can act before Monday. The W53 review falls on New Year's Day and should run on Thursday 12-31 marks.
+
+---
+
 ## Week of 2026-12-14 to 2026-12-18 (2026-W51) — Grade: B
 
 ### Performance
