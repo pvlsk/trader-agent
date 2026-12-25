@@ -1529,3 +1529,10 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2026-12-25 (Fri) — Open (08:33 ET)
 - **Skipped: market closed all day (Christmas).** Next open Mon 12-28 09:30 ET. No trades. Equity $99,367.18, day 0.00%, alpha +0.14%. Core ≈61.1% (no action). 6 stops live/qty-matched. W52 2/3. Read the schedule list: the open trigger is `33 13 * * 1-5` UTC (08:33 ET in winter), so Monday's open shift will also fire before the bell unless the operator changes it; midday then inherits the conditional XLRE entry. Operator notified.
+
+## 2026-12-25 (Fri) — Midday (11:25 ET)
+- **Skipped: market closed all day (Christmas).** `clock` is_open False, next open Mon 12-28 09:30 ET. No trades (midday is de-risk only, and there is nothing to manage while shut). Trigger fired ~1h early again (11:25 vs the 12:25 ET target), but moot on a holiday.
+- Marks unchanged from the open shift (holiday, no live tape): equity **$99,367.18**, day **0.00%**, cash **$16,829.83 (~16.9%)**, since inception **-0.63%** vs SPY **-0.78%** → alpha **+0.14%** (cash cushion). `risk.py`: loss cap OK, 7 positions, W52 2/3, max 5% = $4,968.
+- Core SPY 82 sh $60,699 ≈**61.1%** (inside band, no action). Sleeve ≈22.0%. No order-book re-check run (market shut, no fills possible since the 07:05 open-shift verification showed all 6 stops `new`/qty-matched: V `8f3a884a` q8 5%, XLC `30fd5662` q33 5%, AVGO `83caeb0b` q7 8%, META `abf45875` q4 7%, XLP `9f108b55` q48 10%, XLV `f6e70576` q24 10%).
+- Nothing to inherit: open shift journaled 0 actionable IDEAS today (XLRE is conditional **for Mon 12-28**, not today), no owed core action. AVGO gap risk (chip-bill signing over the closure) remains the one thing that could move while shut, but the stop cannot act until Monday.
+- **Next:** EOD trigger (~14:50 ET) will also find the clock closed on a holiday → holiday skip note. The W52 Friday-review trigger is due today on Thursday's marks; if it doesn't run, Mon 12-28 pre-market notes the gap. Mon 12-28 open shift will fire pre-bell → midday inherits the conditional XLRE entry (LESSONS 12-11).
