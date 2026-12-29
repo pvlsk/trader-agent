@@ -1570,3 +1570,18 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2026-12-29 (Tue, W53) — Open (08:33 ET)
 - **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $99,133.60, day -0.08% (pre-open marks), since inception -0.87% vs SPY -0.96% (alpha +0.09%, level). Core ≈61.1% (no action). 7 stops live/qty-matched. W53 1/3. IDEAS had 0 actionable, so the skip cost no trade today; midday inherits no entries, only hold & verify. Operator ask still open: move the triggers to CRON_TZ=America/New_York.
+
+## 2026-12-29 (Tue, W53) — Midday (11:25 ET, market OPEN) — backfilled by EOD from the midday note in STATE.md
+- **No trades (verify-and-hold).** Midday wrote only to STATE.md, not here, so this is a summary of its note, not a fresh observation. Equity ≈$98,968, day -0.24%, since inception -1.03% vs SPY -1.23% (alpha +0.20%). 7 stops live/qty-matched, no fills. Core ≈61.0%, sleeve ≈25.9%, no action owed. 0 actionable IDEAS to inherit. Tightening XLV and META, and a discretionary XLP cut, remained blocked by the cancel/replace gap.
+
+## 2026-12-29 (Tue, W53) — EOD recap (14:50 ET, market OPEN; close 16:00 — trigger ~1h early again)
+- Actions today: **none.** The open shift was skipped (market closed when it fired at 08:33 ET); IDEAS had 0 actionable, so the skip cost no trade. Midday held. EOD only reconciled.
+- Fills/stops: **no stop fills.** `orders` shows **7 trailing stops live/`new`/qty-matched**, same IDs: XLRE 5% `c17192fa` q87, V 5% `8f3a884a` q8, XLC 5% `30fd5662` q33, AVGO 8% `83caeb0b` q7, META 7% `abf45875` q4, XLP 10% `9f108b55` q48, XLV 10% `f6e70576` q24.
+- No guardrail events and no rejected orders on record. Loss cap not in play (day -0.36%). `risk.py`: W53 **1/3**, 8 positions, max 5% = $4,943.
+- Equity **$98,853.87**, cash **$12,893.07** (~13.0%). Day **-0.36%** ($99,210.64 → $98,853.87, -$357) vs SPY $738.64 → $735.83 = **-0.38%** → **day alpha ≈+0.02%**, i.e. level. With ~13% in cash, matching SPY means the invested satellites did slightly worse than the index. Since inception **-1.15%** vs SPY **-1.35%** → **alpha +0.20%** (Mon +0.18%), inside the ±0.25% range we treat as level with SPY (LESSONS 12-25).
+- Reconciled vs `positions` (day moves are from Monday's EOD marks): SPY 82 sh $60,336 (≈**61.0%** core, inside band; no action), XLRE 87 $3,904 (**-0.8%**, $44.87, day ≈-0.7%; ≈5.1% above the $42.70 close falsifier → intact), V 8 $3,574 (**+1.3%**, $446.79, day flat; ≈7.1% above $417 → intact), XLC 33 $3,827 (**+0.1%**, $115.99, day ≈-0.9%; ≈6.9% above $108.5 → intact), AVGO 7 $2,790 (**+2.6%**, $398.70, day ≈-0.6%; ≈12.3% above $355 → intact), META 4 $2,889 (**+6.8%**, $722.12, day ≈-0.9%; ≈12.0% above $645 → intact), XLV 24 $4,363 (**+10.3%**, $181.79, day ≈+0.1%, the only satellite up), XLP 48 $4,278 (**+4.4%**, $89.12, day ≈-0.4%; thesis BROKEN, trail-only, stop live so no sale owed). STATE matches the broker.
+- Weak spots: XLRE, XLC, AVGO, META and XLP all lagged SPY today; XLC has given back nearly all its gain, and XLRE is slightly under entry on its second day. No thesis line is close.
+- Sleeve ≈$25,625 ≈**25.9%** (target 40%).
+- counters.json: W53, `new_positions_this_week` 1 (XLRE). Correct, no edit.
+- Caveat: intraday marks ~70 min before the close, not official closes; Wed pre-market confirms those. I did not check news, so I give no cause for today's moves.
+- Watch Wed 12-30: Fed minutes and the 10-year yield (XLRE vs $42.70), plus any Chinese response to the chip-export bill (AVGO). 2 slots left. Closed Fri 1-1. Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
