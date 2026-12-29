@@ -1567,3 +1567,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - counters.json: W53, `new_positions_this_week` 1 (XLRE). That is correct, so no edit.
 - Caveat: intraday marks ~69 min before the close, not official closes; the official closes pass to Tue pre-market. I did not check news on the chip-export bill, China or Cuba.
 - Watch Tue 12-29: XLRE's first close vs $42.70 and the 10-year yield, plus any Chinese response to the chip-export bill (AVGO). 2 slots left. Fed minutes Wed 12-30; closed Fri 1-1, when the W53 review trigger is due (on Thu marks). Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-29 (Tue, W53) — Open (08:33 ET)
+- **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $99,133.60, day -0.08% (pre-open marks), since inception -0.87% vs SPY -0.96% (alpha +0.09%, level). Core ≈61.1% (no action). 7 stops live/qty-matched. W53 1/3. IDEAS had 0 actionable, so the skip cost no trade today; midday inherits no entries, only hold & verify. Operator ask still open: move the triggers to CRON_TZ=America/New_York.
