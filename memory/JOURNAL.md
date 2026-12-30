@@ -1585,3 +1585,7 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - counters.json: W53, `new_positions_this_week` 1 (XLRE). Correct, no edit.
 - Caveat: intraday marks ~70 min before the close, not official closes; Wed pre-market confirms those. I did not check news, so I give no cause for today's moves.
 - Watch Wed 12-30: Fed minutes and the 10-year yield (XLRE vs $42.70), plus any Chinese response to the chip-export bill (AVGO). 2 slots left. Closed Fri 1-1. Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-30 (Wed, W53) — Open (08:33 ET)
+- **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $98,992.47, day +0.10% (pre-open marks), since inception -1.01% vs SPY -1.31% as reported (alpha +0.30%, roughly level given the lagging SPY quote). Core ≈61.1% (no action). 7 stops live/qty-matched. W53 1/3.
+- The skip cost no trade: the one idea (XLE, 4%, 5% trail) was reserved for midday, after the EIA crude report. Midday must check all four written conditions in IDEAS.md and either execute or journal which one failed. Operator ask still open: move the triggers to CRON_TZ=America/New_York.
