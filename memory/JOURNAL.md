@@ -1605,3 +1605,7 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - counters.json: W53, `new_positions_this_week` 1 (XLRE). Correct, no edit.
 - Caveat: intraday marks ~69 min before the close, not official closes. The Fed's December minutes were due at 14:00 ET, and SPY slid from $732.03 (11:26 ET) to $728.11, but one news search found no same-day coverage, so I assign no cause.
 - Watch Thu 12-31 (last session before the Fri 1-1 closure): META and XLRE stops, the 10-year yield, and what the minutes said. 2 slots left. The chip-export bill could be decided over the closure (AVGO gap risk). Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2026-12-31 (Thu, W53) — Open (08:33 ET)
+- **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $97,713.52, day -0.33% (pre-open marks), since inception -2.29% vs SPY -2.17% as reported (alpha -0.11%; ≈+0.25% on matched SPY marks, so level). Core ≈61.0% (no action). 7 stops live/qty-matched. W53 1/3.
+- The skip cost no trade: IDEAS had 0 actionable and no core action was owed. XLE shows $63.73 pre-open; its trigger is today's official close > $63.25, so nothing to buy today. Operator ask still open: move the triggers to CRON_TZ=America/New_York.
