@@ -1609,3 +1609,29 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 ## 2026-12-31 (Thu, W53) — Open (08:33 ET)
 - **Skipped: market closed at fire time** (opens 09:30; trigger ~1h early again, cron is fixed in UTC). No trades. Equity $97,713.52, day -0.33% (pre-open marks), since inception -2.29% vs SPY -2.17% as reported (alpha -0.11%; ≈+0.25% on matched SPY marks, so level). Core ≈61.0% (no action). 7 stops live/qty-matched. W53 1/3.
 - The skip cost no trade: IDEAS had 0 actionable and no core action was owed. XLE shows $63.73 pre-open; its trigger is today's official close > $63.25, so nothing to buy today. Operator ask still open: move the triggers to CRON_TZ=America/New_York.
+
+## 2026-12-31 (Thu, W53) — Midday (11:26 ET, market OPEN) — backfilled by EOD from the midday note in STATE.md
+- **No trades (verify-and-hold).** Midday wrote only to STATE.md, so this summarizes its note. Equity ≈$97,104, day -0.95%, since inception -2.90% vs SPY -3.23% (alpha +0.33%). 7 stops live/qty-matched, no fills. Core ≈60.9%, sleeve ≈25.8%, no action owed. 0 actionable IDEAS to inherit. Tightening XLV and a discretionary XLP cut remained blocked by the cancel/replace gap.
+
+## 2026-12-31 (Thu, W53) — EOD recap (14:51 ET, market OPEN; close 16:00 — trigger ~1h early again)
+- Actions today: **none.** The open shift was skipped (market closed when it fired at 08:33 ET); IDEAS had 0 actionable, so the skip cost no trade. Midday held. EOD only reconciled.
+- Fills/stops: **no stop fills.** `orders` shows **7 trailing stops live/`new`/qty-matched**, same IDs: XLRE 5% `c17192fa` q87, V 5% `8f3a884a` q8, XLC 5% `30fd5662` q33, AVGO 8% `83caeb0b` q7, META 7% `abf45875` q4, XLP 10% `9f108b55` q48, XLV 10% `f6e70576` q24.
+- No guardrail events and no rejected orders on record. Day -0.98% is well short of the -3% cap. `risk.py`: W53 **1/3**, 8 positions, max 5% = $4,854.
+- Equity **$97,076.87**, cash **$12,893.07** (~13.3%). Day **-0.98%** (broker's prior close $98,039.89 → $97,076.87, -$963) vs SPY $729.61 → $721.31 = **-1.14%** → **day alpha ≈+0.16%**. That is the ~13% cash cushion, not skill: the satellites fell about as much as SPY. Since inception **-2.92%** vs SPY **-3.29%** → **alpha +0.37%** (Wed +0.27%), price-only and cash-driven; not a claim of outperformance (LESSONS 12-25).
+- **Fourth straight down day; every position is down today.** Week so far (from $99,367.18 / SPY $740.08 on 12-24): book ≈**-2.30%** vs SPY ≈**-2.54%**.
+- Reconciled vs `positions` (day moves are from the broker's prior close; stop = current trigger price): SPY 82 sh $59,147 (≈**60.9%** core, inside band; no action).
+  - XLRE 87 $3,797 (**-3.6%**, $43.65, day -1.5%; 2.2% above the $42.70 close falsifier → intact). Stop $43.02, **1.4% away**.
+  - V 8 $3,478 (**-1.4%**, $434.77, day -1.9%, the worst name; 4.3% above $417 → intact). Stop $426.20, 2.0% away.
+  - XLC 33 $3,744 (**-2.1%**, $113.44, day -0.9%; 4.6% above $108.5 → intact). Stop $112.19, **1.1% away**.
+  - AVGO 7 $2,711 (**-0.4%**, $387.29, day -1.6%; 9.1% above $355 → intact). Stop $373.20, 3.6% away.
+  - META 4 $2,793 (**+3.2%**, $698.22, day -1.0%; 8.3% above $645 → intact). Stop $692.52, **0.8% away**.
+  - XLV 24 $4,301 (**+8.7%**, $179.22, day -0.8%). Stop $173.09, 3.4% away.
+  - XLP 48 $4,210 (**+2.8%**, $87.71, day -0.4%; thesis BROKEN, trail-only, stop live so no sale owed). Stop $84.38, 3.8% away.
+  - STATE matches the broker.
+- Weak spots: V, XLC, AVGO and XLRE are all below entry; those are the last four entries. META, XLC and XLRE could stop out on another ~1% drop, today or at Monday's open. All three together are ≈$10.3k, ≈10.6% of equity, which would take the sleeve to ≈15% and cash to ≈24%. That is the stops working as designed, not a reason to act early.
+- Sleeve ≈$25,034 ≈**25.8%** (target 40%).
+- **XLE: $62.66 at 14:51 ET, below the $63.25 trigger.** Unless the official close is above $63.25, there is no XLE entry to draft for Monday.
+- counters.json: W53, `new_positions_this_week` 1 (XLRE). Correct, no edit.
+- Caveat: intraday marks ~69 min before the close, not official closes. One news search found no same-day coverage, so I assign no cause for today's drop.
+- W53 review **not written here**: it belongs to the Friday review routine, which is due Fri 1-1 on today's marks (as W52 was done on 12-25). Midday's note that it "runs today" is not something EOD does.
+- Watch Mon 1-4 (closed Fri 1-1): stop fills or gaps in META, XLC and XLRE; AVGO, as the chip-export bill is reported to become law 1-1 while we are closed; XLE's official close vs $63.25. Slots reset to 3. Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
