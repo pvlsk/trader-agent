@@ -1635,3 +1635,7 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 - Caveat: intraday marks ~69 min before the close, not official closes. One news search found no same-day coverage, so I assign no cause for today's drop.
 - W53 review **not written here**: it belongs to the Friday review routine, which is due Fri 1-1 on today's marks (as W52 was done on 12-25). Midday's note that it "runs today" is not something EOD does.
 - Watch Mon 1-4 (closed Fri 1-1): stop fills or gaps in META, XLC and XLRE; AVGO, as the chip-export bill is reported to become law 1-1 while we are closed; XLE's official close vs $63.25. Slots reset to 3. Operator asks still open: move the triggers to CRON_TZ=America/New_York; add a cancel/replace subcommand to `scripts/alpaca.py`.
+
+## 2027-01-01 (Fri, W53) — Open (08:33 ET)
+- **Skipped: market closed all day (New Year's Day);** next open Mon 2027-01-04 09:30 ET. No trades. Equity $97,298.42, day 0.00%, since inception -2.70% vs SPY -3.16% as reported (alpha +0.46%; ≈+0.3% on matched SPY marks, mostly cash cushion). Core ≈61.0% (no action). 7 stops live/qty-matched, no fills. W53 1/3.
+- Nothing to hand to midday: IDEAS has 0 actionable. Monday's open shift will skip again (08:33 ET) unless the triggers move to CRON_TZ=America/New_York; midday then inherits its list.
