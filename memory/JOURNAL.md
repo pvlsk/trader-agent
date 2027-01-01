@@ -1639,3 +1639,6 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 ## 2027-01-01 (Fri, W53) — Open (08:33 ET)
 - **Skipped: market closed all day (New Year's Day);** next open Mon 2027-01-04 09:30 ET. No trades. Equity $97,298.42, day 0.00%, since inception -2.70% vs SPY -3.16% as reported (alpha +0.46%; ≈+0.3% on matched SPY marks, mostly cash cushion). Core ≈61.0% (no action). 7 stops live/qty-matched, no fills. W53 1/3.
 - Nothing to hand to midday: IDEAS has 0 actionable. Monday's open shift will skip again (08:33 ET) unless the triggers move to CRON_TZ=America/New_York; midday then inherits its list.
+
+## 2027-01-01 (Fri, W53) — EOD (14:50 ET)
+- **Market closed (New Year's Day); no session, no trades, no fills.** Next open Mon 2027-01-04 09:30 ET. Equity $97,298.42 (≈-0.76% vs the $98,039.89 prior close EOD used on 12-31, so Thursday finished better than its 14:51 ET mark of -0.98%), cash $12,893.07, since inception -2.70% vs SPY -3.16% as reported (alpha +0.46%, mostly cash cushion). `orders` re-checked: 7 stops live/`new`/qty-matched, same IDs; 8 positions match STATE. counters.json correct (W53, 1/3). Watch Monday: META, XLC, V and XLRE, all within ≈2% of their stops, for gaps.
