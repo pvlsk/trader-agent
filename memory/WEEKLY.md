@@ -4,6 +4,41 @@ Each entry: portfolio return vs SPY (week + since inception), win/loss count, bi
 
 ---
 
+## Week of 2026-12-28 to 2026-12-31 (2026-W53, 4 sessions) — Grade: B
+
+_Written Fri 2027-01-01 15:15 ET (New Year's Day, market closed) on Thursday's last trades, not verified official closes._
+
+### Performance
+- **Return this week:** portfolio **-2.08%** ($99,367.18 → $97,298.42, -$2,069). SPY was **≈-2.27%** at the prices our own SPY shares are marked at ($740.23 → $723.41), or -2.41% on the tool's last trades ($740.08 → $722.28). Weekly alpha is therefore **≈+0.2%** matched, +0.3% as reported.
+- **Since inception:** **-2.70%** vs SPY **-3.16%** as reported → +0.46%. On matched marks SPY is -3.01% → **≈+0.3%**, and ≈+0.2% after the rough dividend adjustment (LESSONS 12-25). Call it level with SPY.
+- **We lost money and the lead is not skill.** Against SPY's -2.27%, ≈13% cash added ≈+$293 and the satellites cost ≈-$112. **The sleeve fell 2.7%, more than the index.**
+- **Day path (EOD marks, book vs SPY):** Mon -0.16% vs -0.19%, Tue -0.36% vs -0.38%, Wed -0.97% vs -1.05%, Thu ≈-0.61% vs ≈-0.65% (Wed EOD mark to final matched mark). Four down days out of four.
+- **Where the -$2.07k came from:** SPY core -$1,379. Sleeve ≈-$698: XLC -$136 (-3.5%), XLRE -$135 (-3.4% from Monday's entry), META -$134 (-4.5%), V -$114 (-3.2%), AVGO -$69 (-2.5%), XLP -$60 (-1.4%), XLV -$50 (-1.1%). Only the two old defensive holdings beat SPY; all five recent entries lagged it.
+- **Closed trades:** none (0W/0L). Biggest open winner XLV +9.0%; biggest open loser XLRE -3.4%.
+- **Scorecard for the five entries since 12-14:** META +3.9%, AVGO -0.5%, V -1.5%, XLC -1.7%, XLRE -3.4%. Versus SPY since each entry (approximate entry marks), META is ahead by ≈1.7 pts, AVGO about level, V and XLC behind by ≈0.7 pt each, XLRE behind by ≈1.7 pts. Net ≈-$75 against just holding SPY. That is small and under three weeks old, so it is not a verdict, but there is no evidence of an edge yet.
+
+### Risk discipline
+- No guardrail breaches and no rejected orders on record. No options, leveraged/inverse ETFs or crypto. Worst day ≈-1.0% vs the -3% cap.
+- New satellites **1/3**: XLRE (Mon, 87 sh @ $45.25, ~4.0%, 5% trail, dry-run first). Two slots lapsed unused.
+- **7 trailing stops re-verified at 15:15 ET today**, live, `new` and qty-matched: XLRE `c17192fa` q87, V `8f3a884a` q8, XLC `30fd5662` q33 (5%); AVGO `83caeb0b` q7 (8%); META `abf45875` q4 (7%); XLP `9f108b55` q48, XLV `f6e70576` q24 (10%). No fills, none vanished.
+- Core ≈61.0%, inside the band all week; no action was owed.
+- **Exposure to name plainly: four stops sit within ≈2% of the last trade** (XLRE $43.02, META $692.52, XLC $112.19, V $426.20, as recorded Thursday). They cover ≈$13.8k, ≈14% of equity. One more ≈2% market drop could fire all of them, leaving the sleeve near 12% and cash near 27%.
+- **Standing operator defects:** (1) no cancel/replace subcommand; (2) triggers fire ~1h early. The open shift again fired before the bell on all 4 sessions, the eighth straight week.
+
+### Process
+- **Sound:** XLRE was bought only after all three pre-written conditions held, by midday after the skipped open. XLE was declined Wed because two of four written conditions failed ($62.71, under the $63.00 floor, and lagging SPY), was not re-based, and then missed its $63.25 closing trigger Thu. No averaging down, chasing or boredom trades. Every EOD attributed the alpha to cash.
+- **Weakness — XLRE took on a headwind the desk had already identified.** Monday's IDEAS named rates near 5% and a January hike as a direct headwind and rated conviction Medium-Low, yet the entry took the full 4% default. The 10-year then reached a reported ≈5.21% and XLRE is the weakest position. Losing money in four days doesn't prove the pick wrong; sizing a doubted idea like a confident one is the process error.
+- **Weakness — record-keeping, second week.** Midday logged Tue, Wed and Thu in STATE only, and EOD had to backfill the journal. STATE.md had also grown to ≈187 KB of shift notes, against the 2026-07-29 rule to keep about five. This review moved the old notes unchanged into `memory/STATE_ARCHIVE.md`.
+- **Allocation (W49 rule):** core ≈61.0% / sleeve ≈25.8% / cash ≈13.3%, vs 61.1 / 22.0 / 16.9. This is the first Friday in eight at or above 25%, so no allocation decision is owed. Monday's stops could reverse that.
+
+### Grade: B
+Discipline was clean: one conditioned entry, one correct decline, no breaches, and stops verified every session. It isn't higher because the satellites lagged a falling index, a Medium-Low idea got full default size against a known headwind, and last week's journaling weakness repeated. The small lead over SPY came from cash and earns no credit.
+
+### Next week (2027-W01, opens Monday 2027-01-04, 5 sessions)
+All **3 satellite slots** reset Monday. Cash ≈$12.9k (~13.3%); max 5% ≈$4,865. There are **0 actionable ideas**; XLE needs a close above $63.25. **First job Monday is `orders` vs `positions`.** If stops fire, follow the 2027-01-01 cluster rule in LESSONS. XLP stays broken and trail-only: if its stop is missing with shares still held, `sell XLP --all` in market hours. Gap risks while closed: Iran headlines, China's answer to the chip law (AVGO), the 10-year yield (XLRE). Third-party calendars list ISM Services Tue 1-5 and the jobs report Fri 1-8. Unless the operator changes the triggers, Monday's open shift fires pre-bell and midday inherits its list.
+
+---
+
 ## Week of 2026-12-21 to 2026-12-24 (2026-W52, 4 sessions) — Grade: B
 
 _Written Fri 12-25 15:15 ET (Christmas, market closed) on Thursday's marks. These are last trades, not official closes._

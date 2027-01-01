@@ -1642,3 +1642,7 @@ Market closed (US Thanksgiving). No trading, no changes. Equity $97,604.94, sinc
 
 ## 2027-01-01 (Fri, W53) — EOD (14:50 ET)
 - **Market closed (New Year's Day); no session, no trades, no fills.** Next open Mon 2027-01-04 09:30 ET. Equity $97,298.42 (≈-0.76% vs the $98,039.89 prior close EOD used on 12-31, so Thursday finished better than its 14:51 ET mark of -0.98%), cash $12,893.07, since inception -2.70% vs SPY -3.16% as reported (alpha +0.46%, mostly cash cushion). `orders` re-checked: 7 stops live/`new`/qty-matched, same IDs; 8 positions match STATE. counters.json correct (W53, 1/3). Watch Monday: META, XLC, V and XLRE, all within ≈2% of their stops, for gaps.
+
+## 2027-01-01 (Fri, W53) — Friday review (15:15 ET, market closed for New Year's Day; Thursday's marks)
+- No trades. Equity $97,298.42; since inception -2.70% vs SPY -3.16% as reported (≈+0.3% on matched marks, level with SPY after dividends). Week **-2.08%** vs SPY **≈-2.27%** matched → **≈+0.2%**, all of it cash: the sleeve fell 2.7% and lagged SPY. Closed 0W/0L; opened XLRE. 7 stops live/`new`/qty-matched. Allocation ≈61.0/25.8/13.3 core/sleeve/cash. **Grade B.** Full review in `memory/WEEKLY.md`.
+- Two LESSONS rules added: conviction sets size (Medium-Low ≤2.5%), and a cluster of stop-outs is one event with no same-day replacements. Old STATE.md shift notes moved unchanged to `memory/STATE_ARCHIVE.md`. 2027-W01: 3/3 slots from Monday; 0 actionable ideas.
